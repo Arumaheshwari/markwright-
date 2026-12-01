@@ -1,0 +1,1479 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markwright — AI Brand, Signature &amp; Stationery Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&amp;family=Inter:wght@400;500;600&amp;family=Sora:wght@700&amp;family=Outfit:wght@600&amp;family=Space+Grotesk:wght@700&amp;family=Montserrat:wght@700&amp;family=Poppins:wght@600&amp;family=Playfair+Display:wght@700&amp;family=DM+Serif+Display&amp;family=Cormorant+Garamond:wght@700&amp;family=Fredoka:wght@600&amp;family=Cinzel:wght@600&amp;family=Marcellus&amp;family=Tenor+Sans&amp;family=Great+Vibes&amp;family=Allura&amp;family=Mrs+Saint+Delafield&amp;family=Herr+Von+Muellerhoff&amp;family=Sacramento&amp;family=Yellowtail&amp;family=Mr+Dafoe&amp;family=Homemade+Apple&amp;display=swap">
+<style>
+:root{
+  --bg:#F4F7F9;--surface:#FFFFFF;--ink:#0F172A;--muted:#526170;--line:#DCE4EC;
+  --accent:#0A7A6B;--accent-2:#14B8A6;--accent-ink:#FFFFFF;--accent-soft:#E0F5F1;--danger:#B42318;
+  --glass:rgba(255,255,255,0.82);
+  --glow:radial-gradient(circle at 20% 0%,rgba(20,184,166,0.12),transparent 52%),radial-gradient(circle at 85% 10%,rgba(31,75,255,0.08),transparent 48%);
+  --display:'Bricolage Grotesque','Inter',system-ui,sans-serif;
+  --text:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B0F14;--surface:#131922;--ink:#F1F5F9;--muted:#94A3B8;--line:#222D3B;
+    --accent:#2DD4BF;--accent-2:#38BDF8;--accent-ink:#04231E;--accent-soft:#112D2B;--danger:#F97066;
+    --glass:rgba(19,25,34,0.82);
+    --glow:radial-gradient(circle at 20% 0%,rgba(45,212,191,0.14),transparent 52%),radial-gradient(circle at 85% 10%,rgba(56,189,248,0.10),transparent 48%);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B0F14;--surface:#131922;--ink:#F1F5F9;--muted:#94A3B8;--line:#222D3B;
+  --accent:#2DD4BF;--accent-2:#38BDF8;--accent-ink:#04231E;--accent-soft:#112D2B;--danger:#F97066;
+  --glass:rgba(19,25,34,0.82);
+  --glow:radial-gradient(circle at 20% 0%,rgba(45,212,191,0.14),transparent 52%),radial-gradient(circle at 85% 10%,rgba(56,189,248,0.10),transparent 48%);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);background-image:var(--glow);background-attachment:fixed;color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Sticky Glass Header */
+header{position:sticky;top:0;z-index:25;background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.25rem;letter-spacing:-.02em}
+.brand .bg{fill:url(#brand-grad)}
+.brand .fg{fill:#FFFFFF}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px;font-size:14.5px;font-weight:500}
+.bar nav a{text-decoration:none;color:var(--muted);transition:color .15s}
+.bar nav a:hover{color:var(--ink)}
+.theme-btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .15s}
+.theme-btn:hover{border-color:var(--accent);background:var(--accent-soft)}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,490px);gap:52px;align-items:start;padding-block:38px 56px}
+.pill-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:600;letter-spacing:.02em;margin-bottom:16px;border:1px solid rgba(20,184,166,0.22)}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,4.6vw,3.55rem);line-height:1.05;letter-spacing:-.035em;margin:0 0 18px;text-wrap:balance}
+.lede{color:var(--muted);font-size:1.08rem;max-width:52ch;margin:0}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px;padding:0;margin:30px 0 0;max-width:52ch}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--muted)}
+.steps li::before{content:counter(s);flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:13px;font-variant-numeric:tabular-nums}
+.steps strong{display:block;color:var(--ink);font-weight:600}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 4px 16px rgba(15,23,42,.04),0 20px 44px rgba(15,23,42,.08)}
+.field{display:grid;gap:6px;margin-bottom:14px;min-width:0}
+.field label{font-size:13px;font-weight:600;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14.5px;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
+.field textarea{resize:vertical;min-height:84px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.row3{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:12px}
+.err{color:var(--danger);font-size:13px;min-height:1.2em;margin:-6px 0 8px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 15px;font-weight:600;font-size:14px;cursor:pointer;transition:transform .12s,background .15s,border-color .15s}
+.btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));border-color:transparent;color:var(--accent-ink);padding:12px 22px;font-size:15px;box-shadow:0 6px 18px rgba(10,122,107,.24)}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.sm{padding:6px 11px;font-size:12.5px;border-radius:8px;font-weight:600}
+.note{color:var(--muted);font-size:13px}
+
+/* Sections & Toolbars */
+.sec{padding-block:38px;border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:22px}
+.sec-head h2{font-family:var(--display);font-size:1.8rem;letter-spacing:-.025em;line-height:1.15;margin:0 0 4px}
+.status{color:var(--muted);font-size:14.5px;margin:0;max-width:70ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:11px;background:var(--surface);padding:3px;gap:2px}
+.seg button{border:0;background:none;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer;transition:all .15s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:700}
+
+/* Cards & Grids */
+.grid{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(15,23,42,.08)}
+.card[data-selected="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent),0 12px 28px rgba(10,122,107,.14)}
+.pick{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}
+.cv{height:205px;padding:18px;border-bottom:1px solid var(--line)}
+.cv svg{display:block;width:100%;height:100%}
+.card .foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding:12px 15px}
+.card .foot b{display:block;font-size:14px;font-weight:600}
+.card .foot span{display:block;font-size:12.5px;color:var(--muted)}
+.acts{display:flex;gap:6px}
+.sigcv{aspect-ratio:360/150;background:#fff;border-bottom:1px solid var(--line)}
+.sigcv svg{display:block;width:100%;height:100%}
+
+/* Draw-your-own signature pad */
+.draw-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:22px;box-shadow:0 4px 16px rgba(15,23,42,.03)}
+.draw-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.draw-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ink-dot{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;transition:transform .12s}
+.ink-dot:hover{transform:scale(1.1)}
+.ink-dot[aria-pressed="true"]{outline:2px solid var(--accent);outline-offset:2px}
+#sig-pad{display:block;width:100%;height:165px;background:#FFFFFF;border:1.5px dashed var(--line);border-radius:10px;cursor:crosshair;touch-action:none}
+
+/* Designer Cards Grid */
+.card-style-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.cards-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(350px,1fr))}
+.card-cv{height:260px;padding:20px;border-bottom:1px solid var(--line);background:radial-gradient(circle at center,#E9EFF4,#DCE4EC);display:grid;place-items:center;transition:height .2s ease}
+.cards-grid.is-portrait .card-cv{height:375px}
+.card-cv svg{display:block;width:100%;height:100%;filter:drop-shadow(0 8px 18px rgba(15,23,42,.14))}
+
+/* Brand Preview Kit */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);min-width:0}
+.tile .stage{height:195px;padding:20px;display:grid;place-items:center}
+.tile .stage svg{display:block;width:100%;height:100%}
+.tile .stage.icons{display:flex;align-items:flex-end;justify-content:center;gap:18px}
+.tile .stage.icons svg{width:auto;height:auto;flex:none}
+.tile .cap{font-size:12.5px;color:var(--muted);padding:10px 14px;border-top:1px solid var(--line);font-weight:500}
+.palette{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.swatch{display:grid;gap:6px;width:128px;border:1px solid var(--line);border-radius:12px;padding:7px;background:var(--surface);cursor:pointer;text-align:left;transition:transform .15s,border-color .15s}
+.swatch:hover{transform:translateY(-2px);border-color:var(--accent)}
+.swatch i{display:block;height:46px;border-radius:8px;border:1px solid rgba(128,128,128,.2)}
+.swatch b{font-size:12px;font-weight:600;padding-inline:2px}
+.swatch span{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;padding-inline:2px}
+.fonts{margin:14px 0 0;color:var(--muted);font-size:14px}
+.sigfield{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.sigfield input{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14.5px;min-width:0;width:min(300px,100%)}
+
+.foot-note{padding-block:32px 56px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+.foot-note p{margin:0;max-width:75ch}
+
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s;z-index:30;max-width:90vw;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+#toast.show{opacity:1}
+#codepanel{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--surface);border-top:1px solid var(--line);padding-top:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));box-shadow:0 -12px 32px rgba(0,0,0,.15)}
+#codepanel textarea{display:block;width:100%;height:140px;margin:10px 0;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+#codepanel .head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+
+@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr);gap:32px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:800px){.kit{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.grid,.cards-grid,.row2{grid-template-columns:minmax(0,1fr)}.bar nav{gap:12px}.panel{padding:18px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Markwright home">
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <defs><linearGradient id="brand-grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0A7A6B"/><stop offset="100%" stop-color="#1F4BFF"/></linearGradient></defs>
+        <rect class="bg" width="32" height="32" rx="9"/><path class="fg" d="M8 24 L16 7 L24 24 H20 L16 15.5 L12 24Z"/>
+      </svg>
+      <span>Markwright</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#concepts">Logos</a>
+      <a href="#kit">Brand Kit</a>
+      <a href="#signatures">Signatures</a>
+      <a href="#cards">Designer Cards</a>
+      <button type="button" class="theme-btn" id="studio-theme" aria-label="Toggle dark or light studio theme">◑ Studio Mode</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero">
+    <div>
+      <div class="pill-tag">✦ Brand Identity, Signature &amp; Stationery Studio</div>
+      <h1>Describe your company. Get a logo, signature &amp; cards.</h1>
+      <p class="lede">Enter a name and a few lines about your business. Markwright matches a curated color combo, gradient finish, typeface, and symbol—generating 12 logo concepts, 18 signature styles, and 5 designer cards in 6 styles.</p>
+      <ol class="steps">
+        <li><div><strong>Describe the business</strong>Name, tagline and what you do. Pick from 14 curated color combos and switch between Solid or Gradient fills.</div></li>
+        <li><div><strong>Pick a concept &amp; signature</strong>Switch backgrounds, test 18 signature styles, or draw your own signature with your mouse or touchscreen.</div></li>
+        <li><div><strong>Customize &amp; export</strong>Style your Invitation, Thank You, Business Card, VIP Pass, and Certificate in Landscape or Portrait and download crisp SVGs.</div></li>
+      </ol>
+    </div>
+
+    <form class="panel" id="brief" novalidate>
+      <div class="field">
+        <label for="f-name">Company name</label>
+        <input id="f-name" name="name" type="text" maxlength="40" autocomplete="off" value="Brewhaus Coffee Roasters" required>
+      </div>
+      <div class="field">
+        <label for="f-tag">Tagline <span class="note">(optional)</span></label>
+        <input id="f-tag" name="tag" type="text" maxlength="48" autocomplete="off" value="Small batch, slow mornings">
+      </div>
+      <div class="field">
+        <label for="f-desc">What does the company do?</label>
+        <textarea id="f-desc" name="desc" maxlength="400">A neighbourhood coffee roaster and cafe serving single origin beans, fresh pastries and slow mornings.</textarea>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="f-mood">Color Combo (14 Palettes)</label>
+          <select id="f-mood">
+            <option value="auto">Match industry</option>
+            <option value="aurora">Aurora Teal (Indigo → Aqua)</option>
+            <option value="cyber">Cyber Violet (Purple → Cyan)</option>
+            <option value="cobalt">Cobalt Sky (Sapphire → Mint)</option>
+            <option value="ultraviolet">Ultraviolet Pulse (Indigo → Magenta)</option>
+            <option value="sunset">Sunset Ember (Coral → Amber)</option>
+            <option value="tangerine">Tangerine Glow (Orange → Gold)</option>
+            <option value="berry">Berry Velvet (Crimson → Rose)</option>
+            <option value="terracotta">Terracotta Clay (Rust → Sand Gold)</option>
+            <option value="gold">Midnight &amp; Gold (Obsidian → Gold)</option>
+            <option value="emerald">Emerald &amp; Brass (Forest → Brass)</option>
+            <option value="burgundy">Burgundy &amp; Champagne</option>
+            <option value="slate">Slate &amp; Copper</option>
+            <option value="botanical">Botanical Sage (Olive → Lime)</option>
+            <option value="oceanic">Oceanic Mist (Teal → Seafoam)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-fill">Color Fill Mode</label>
+          <select id="f-fill">
+            <option value="gradient">Gradient Blend (2-Tone)</option>
+            <option value="solid">Solid Colors</option>
+          </select>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="f-tone">Typography Style</label>
+          <select id="f-tone">
+            <option value="auto">Match industry</option>
+            <option value="modern">Modern</option>
+            <option value="classic">Classic</option>
+            <option value="playful">Playful</option>
+            <option value="luxury">Luxury</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-industry">Industry</label>
+          <select id="f-industry"><option value="auto">Detect from text</option></select>
+        </div>
+      </div>
+      <div class="err" id="f-err" role="alert"></div>
+      <div class="actions">
+        <button class="btn primary" type="submit">Design my brand</button>
+        <span class="note" id="example-note">Live preview active. Edit any field to update.</span>
+      </div>
+    </form>
+  </section>
+
+  <section class="wrap sec" id="concepts" aria-labelledby="h-concepts">
+    <div class="sec-head">
+      <div>
+        <h2 id="h-concepts">Logo concepts</h2>
+        <p class="status" id="status" aria-live="polite"></p>
+      </div>
+      <div class="tools">
+        <div class="seg" id="fill-seg" role="group" aria-label="Color fill mode">
+          <button type="button" data-fill="gradient" aria-pressed="true">Gradient</button>
+          <button type="button" data-fill="solid" aria-pressed="false">Solid</button>
+        </div>
+        <div class="seg" id="bg-seg" role="group" aria-label="Preview background">
+          <button type="button" data-bg="light" aria-pressed="true">White</button>
+          <button type="button" data-bg="dark" aria-pressed="false">Dark</button>
+          <button type="button" data-bg="tint" aria-pressed="false">Tint</button>
+        </div>
+        <button class="btn" type="button" id="more">More variations</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="wrap sec" id="kit" aria-labelledby="h-kit">
+    <div class="sec-head">
+      <div>
+        <h2 id="h-kit">Brand preview</h2>
+        <p class="status" id="kit-status">The selected concept on light and dark grounds, as an app icon, with its color swatches and gradient.</p>
+      </div>
+    </div>
+    <div class="kit">
+      <div class="tile"><div class="stage" id="kit-light" style="background:#FFFFFF"></div><div class="cap">On white</div></div>
+      <div class="tile"><div class="stage" id="kit-dark" style="background:#0F1317"></div><div class="cap">On dark</div></div>
+      <div class="tile"><div class="stage icons" id="kit-icon" style="background:#EEF2F4"></div><div class="cap">App icon at three sizes</div></div>
+    </div>
+    <div class="palette" id="palette"></div>
+    <p class="fonts" id="fonts-line"></p>
+  </section>
+
+  <section class="wrap sec" id="signatures" aria-labelledby="h-sig">
+    <div class="sec-head">
+      <div>
+        <h2 id="h-sig">Signature styles</h2>
+        <p class="status">Draw your own handwritten signature below, or choose from 18 generated scripts, monograms, wax seals, and stamps (supports Solid &amp; Gradient ink).</p>
+      </div>
+      <div class="sigfield">
+        <label for="sig-name" class="note">Name to sign</label>
+        <input id="sig-name" type="text" maxlength="40" autocomplete="off" value="Brewhaus Coffee Roasters">
+      </div>
+    </div>
+
+    <div class="draw-box">
+      <div class="draw-head">
+        <div>
+          <strong>Draw your own signature</strong>
+          <span class="note" style="display:block">Sign with your mouse, trackpad, or touchscreen. Use Brand Gradient or classic pen inks.</span>
+        </div>
+        <div class="draw-controls">
+          <span class="note">Ink:</span>
+          <button type="button" class="ink-dot" data-ink="#14161B" style="background:#14161B" aria-pressed="true" aria-label="Black ink"></button>
+          <button type="button" class="ink-dot" data-ink="#17226B" style="background:#17226B" aria-pressed="false" aria-label="Navy blue ink"></button>
+          <button type="button" class="ink-dot" data-ink="brand-grad" id="pad-grad-dot" style="background:linear-gradient(135deg,#0A7A6B,#1F4BFF)" aria-pressed="false" aria-label="Brand gradient ink" title="Brand Gradient Ink"></button>
+          <label class="note" style="display:flex;align-items:center;gap:6px">Thickness
+            <input id="pen-size" type="range" min="1.5" max="6" step="0.5" value="3" style="width:76px">
+          </label>
+          <button type="button" class="btn sm" id="pad-undo">Undo</button>
+          <button type="button" class="btn sm" id="pad-clear">Clear</button>
+          <button type="button" class="btn sm" id="pad-copy">Copy SVG</button>
+          <button type="button" class="btn sm primary" id="pad-dl">Download SVG</button>
+        </div>
+      </div>
+      <svg id="sig-pad" viewBox="0 0 720 165" preserveAspectRatio="none" role="img" aria-label="Signature drawing pad">
+        <defs id="pad-defs"></defs>
+        <path d="M32 128 H688" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+      </svg>
+    </div>
+
+    <div class="grid" id="sig-grid"></div>
+  </section>
+
+  <section class="wrap sec" id="cards" aria-labelledby="h-cards">
+    <div class="sec-head">
+      <div>
+        <h2 id="h-cards">Designer stationery &amp; cards</h2>
+        <p class="status">Choose Landscape or Portrait orientation, 6 architectural &amp; luxury styles, and 4 paper finishes, synced with your logo and signature.</p>
+      </div>
+      <div class="tools">
+        <div class="seg" id="card-orient-seg" role="group" aria-label="Card orientation">
+          <button type="button" data-corient="landscape" aria-pressed="true">▭ Landscape</button>
+          <button type="button" data-corient="portrait" aria-pressed="false">▯ Portrait</button>
+        </div>
+        <div class="seg" id="card-theme-seg" role="group" aria-label="Card paper finish">
+          <button type="button" data-ctheme="ivory" aria-pressed="true">Ivory</button>
+          <button type="button" data-ctheme="dark" aria-pressed="false">Midnight</button>
+          <button type="button" data-ctheme="tint" aria-pressed="false">Brand Tint</button>
+          <button type="button" data-ctheme="gradient" aria-pressed="false">Gradient</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-style-bar">
+      <span class="note" style="font-weight:600;color:var(--ink)">Card Style (6 Designs):</span>
+      <div class="seg" id="card-style-seg" role="group" aria-label="Card design style">
+        <button type="button" data-cstyle="heritage" aria-pressed="true">Classic Heritage</button>
+        <button type="button" data-cstyle="modern" aria-pressed="false">Modern Architectural</button>
+        <button type="button" data-cstyle="luxury" aria-pressed="false">Editorial Luxury</button>
+        <button type="button" data-cstyle="playful" aria-pressed="false">Bold &amp; Playful</button>
+        <button type="button" data-cstyle="minimal" aria-pressed="false">Minimalist Gallery</button>
+        <button type="button" data-cstyle="deco" aria-pressed="false">Art Deco Royal</button>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-bottom:22px">
+      <div class="row3" style="margin-bottom:12px">
+        <div class="field" style="margin:0">
+          <label for="card-event">Invitation event title</label>
+          <input id="card-event" type="text" maxlength="38" value="Grand Opening &amp; Tasting">
+        </div>
+        <div class="field" style="margin:0">
+          <label for="card-when">Date, time &amp; venue</label>
+          <input id="card-when" type="text" maxlength="54" value="Saturday, 18 Oct · 6:00 PM · Studio 4">
+        </div>
+        <div class="field" style="margin:0">
+          <label for="card-thanks">Thank you note</label>
+          <input id="card-thanks" type="text" maxlength="84" value="Thank you for being part of our story and supporting our craft.">
+        </div>
+      </div>
+      <div class="row3">
+        <div class="field" style="margin:0">
+          <label for="card-role">Founder title / role</label>
+          <input id="card-role" type="text" maxlength="40" value="Founder &amp; Creative Director">
+        </div>
+        <div class="field" style="margin:0">
+          <label for="card-contact">Contact details (Business card)</label>
+          <input id="card-contact" type="text" maxlength="58" value="hello@brewhaus.co · +91 98100 42190">
+        </div>
+        <div class="field" style="margin:0">
+          <label for="card-offer">VIP Pass / Voucher headline</label>
+          <input id="card-offer" type="text" maxlength="42" value="VIP Guest Pass · 20% Welcome Privilege">
+        </div>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="card-grid"></div>
+  </section>
+
+  <div class="wrap foot-note">
+    <p>Concepts are drawn from rules applied to your wording, so treat them as starting points. Check that a name is free to use and register it before you print or publish anything. Signatures are typographic or hand-drawn styles and are not legally verified.</p>
+  </div>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<section id="codepanel" hidden aria-label="SVG code">
+  <div class="head"><strong>Copy the SVG code</strong><button class="btn sm" type="button" id="code-close">Close</button></div>
+  <textarea id="code-text" readonly aria-label="SVG code"></textarea>
+  <span class="note">Your browser blocked automatic copying. The code is selected, so press Ctrl+C or Cmd+C.</span>
+</section>
+
+<script>
+const r1=n=>Math.round(n*10)/10;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+function hash(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function hexToRgb(h){h=h.replace('#','');return [0,2,4].map(i=>parseInt(h.slice(i,i+2),16))}
+function rgbToHex(a){return '#'+a.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('')}
+function mix(a,b,t){const A=hexToRgb(a),B=hexToRgb(b);return rgbToHex(A.map((v,i)=>v+(B[i]-v)*t))}
+function lum(h){if(!h||!h.startsWith('#'))return 0.2;const [r,g,b]=hexToRgb(h).map(v=>{v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)});return 0.2126*r+0.7152*g+0.0722*b}
+const onColor=c=>lum(c)>0.42?'#0F1317':'#FFFFFF';
+
+const FONTS={
+  'Sora':{w:700,q:'Sora:wght@700',g:'sans-serif'},
+  'Outfit':{w:600,q:'Outfit:wght@600',g:'sans-serif'},
+  'Space Grotesk':{w:700,q:'Space+Grotesk:wght@700',g:'sans-serif'},
+  'Montserrat':{w:700,q:'Montserrat:wght@700',g:'sans-serif'},
+  'Poppins':{w:600,q:'Poppins:wght@600',g:'sans-serif'},
+  'Playfair Display':{w:700,q:'Playfair+Display:wght@700',g:'serif'},
+  'DM Serif Display':{w:400,q:'DM+Serif+Display',g:'serif'},
+  'Cormorant Garamond':{w:700,q:'Cormorant+Garamond:wght@700',g:'serif'},
+  'Fredoka':{w:600,q:'Fredoka:wght@600',g:'sans-serif'},
+  'Cinzel':{w:600,q:'Cinzel:wght@600',g:'serif'},
+  'Marcellus':{w:400,q:'Marcellus',g:'serif'},
+  'Tenor Sans':{w:400,q:'Tenor+Sans',g:'sans-serif'},
+  'Inter':{w:500,q:'Inter:wght@500',g:'sans-serif'},
+  'Great Vibes':{w:400,q:'Great+Vibes',g:'cursive'},
+  'Allura':{w:400,q:'Allura',g:'cursive'},
+  'Mrs Saint Delafield':{w:400,q:'Mrs+Saint+Delafield',g:'cursive'},
+  'Herr Von Muellerhoff':{w:400,q:'Herr+Von+Muellerhoff',g:'cursive'},
+  'Sacramento':{w:400,q:'Sacramento',g:'cursive'},
+  'Yellowtail':{w:400,q:'Yellowtail',g:'cursive'},
+  'Mr Dafoe':{w:400,q:'Mr+Dafoe',g:'cursive'},
+  'Homemade Apple':{w:400,q:'Homemade+Apple',g:'cursive'}
+};
+const TONES={
+  modern:{label:'Modern',track:-0.01,up:false,list:['Sora','Outfit','Space Grotesk','Montserrat','Poppins']},
+  classic:{label:'Classic',track:0,up:false,list:['Playfair Display','DM Serif Display','Cormorant Garamond']},
+  playful:{label:'Playful',track:0,up:false,list:['Fredoka','Poppins','Outfit']},
+  luxury:{label:'Luxury',track:0.12,up:true,list:['Cinzel','Marcellus','Tenor Sans','Cormorant Garamond']}
+};
+
+/* 14 Curated Color Combos */
+const MOODS={
+  aurora:{label:'Aurora Teal',pal:['#1F4BFF','#14C8B0','#0B1220']},
+  cyber:{label:'Cyber Violet',pal:['#7C3AED','#06B6D4','#110B29']},
+  cobalt:{label:'Cobalt Sky',pal:['#0284C7','#34D399','#081B2E']},
+  ultraviolet:{label:'Ultraviolet Pulse',pal:['#4F46E5','#EC4899','#160A26']},
+  sunset:{label:'Sunset Ember',pal:['#E11D48','#F59E0B','#1F0A10']},
+  tangerine:{label:'Tangerine Glow',pal:['#EA580C','#FACC15','#261105']},
+  berry:{label:'Berry Velvet',pal:['#9D174D','#FB7185','#2A0815']},
+  terracotta:{label:'Terracotta Clay',pal:['#B45309','#EAB308','#1E140A']},
+  gold:{label:'Midnight & Gold',pal:['#111827','#C9A227','#090D16']},
+  emerald:{label:'Emerald & Brass',pal:['#065F46','#D4AF37','#042118']},
+  burgundy:{label:'Burgundy & Champagne',pal:['#581C3C','#E0A96D','#1C0913']},
+  slate:{label:'Slate & Copper',pal:['#1E293B','#D97706','#0F172A']},
+  botanical:{label:'Botanical Sage',pal:['#3F6212','#84CC16','#142105']},
+  oceanic:{label:'Oceanic Mist',pal:['#0F766E','#2DD4BF','#052422']}
+};
+
+const INDUSTRIES={
+  tech:{label:'Technology',tone:'modern',motifs:['network','orbit','bolt'],
+    kw:['software','app','apps','ai','tech','digital','cloud','data','database','saas','web','website','code','coding','startup','cyber','platform','robot','automation','developer','analytics','iot','it services'],
+    pals:[['#1F4BFF','#14C8B0','#0B1220'],['#7C3AED','#06B6D4','#110B29'],['#0284C7','#34D399','#081B2E']]},
+  food:{label:'Food and drink',tone:'playful',motifs:['cup','flame','leaf'],
+    kw:['coffee','cafe','café','restaurant','food','foods','bakery','kitchen','catering','tea','chef','pizza','burger','sweets','juice','dining','pastry','pastries','roast','brew','bar','snack','biryani','dhaba'],
+    pals:[['#B45309','#EAB308','#1E140A'],['#EA580C','#FACC15','#261105'],['#065F46','#D4AF37','#042118']]},
+  health:{label:'Health and care',tone:'modern',motifs:['cross','heart','leaf'],
+    kw:['health','clinic','medical','doctor','hospital','dental','dentist','pharmacy','caring','therapy','wellness','diagnostic','nursing','physio','skin','mental'],
+    pals:[['#0F766E','#2DD4BF','#052422'],['#0284C7','#34D399','#081B2E'],['#1F4BFF','#14C8B0','#0B1220']]},
+  finance:{label:'Finance',tone:'classic',motifs:['bars','shield','peak'],
+    kw:['finance','financial','bank','invest','loan','insurance','accounting','accountant','tax','wealth','capital','fund','fintech','payment','trading','credit','mutual','audit'],
+    pals:[['#111827','#C9A227','#090D16'],['#065F46','#D4AF37','#042118'],['#1E293B','#D97706','#0F172A']]},
+  education:{label:'Education',tone:'modern',motifs:['book','spark','peak'],
+    kw:['school','education','learn','tutor','coaching','academy','training','course','university','college','study','institute','classes','kids','student','teach'],
+    pals:[['#1F4BFF','#14C8B0','#0B1220'],['#4F46E5','#EC4899','#160A26'],['#0284C7','#34D399','#081B2E']]},
+  creative:{label:'Creative and media',tone:'playful',motifs:['spark','orbit','leafy'],
+    kw:['design','creative','studio','photograph','media','film','art','agency','marketing','branding','advertis','production','music','video','content','animation'],
+    pals:[['#E11D48','#F59E0B','#1F0A10'],['#4F46E5','#EC4899','#160A26'],['#7C3AED','#06B6D4','#110B29']]},
+  realestate:{label:'Real estate and building',tone:'classic',motifs:['house','peak','leafy'],
+    kw:['real estate','property','properties','builder','builders','construction','interior','architect','homes','realty','housing','developer','furniture','renovation','plumbing'],
+    pals:[['#1E293B','#D97706','#0F172A'],['#B45309','#EAB308','#1E140A'],['#0F766E','#2DD4BF','#052422']]},
+  fashion:{label:'Fashion and beauty',tone:'luxury',motifs:['diamond','heart','spark'],
+    kw:['fashion','clothing','boutique','jewel','apparel','salon','beauty','cosmetic','makeup','textile','luxury','saree','garment','spa','skincare','perfume'],
+    pals:[['#581C3C','#E0A96D','#1C0913'],['#9D174D','#FB7185','#2A0815'],['#111827','#C9A227','#090D16']]},
+  nature:{label:'Nature and farming',tone:'modern',motifs:['leaf','mountain','flame'],
+    kw:['organic','farm','eco','green','agricultur','nature','sustainable','solar','plant','herbal','ayurvedic','forest','renewable','dairy'],
+    pals:[['#3F6212','#84CC16','#142105'],['#065F46','#D4AF37','#042118'],['#0F766E','#2DD4BF','#052422']]},
+  travel:{label:'Travel and hospitality',tone:'playful',motifs:['compass','mountain','peak'],
+    kw:['travel','tour','trip','hotel','tourism','holiday','adventure','trek','resort','hospitality','booking','vacation','stay','homestay'],
+    pals:[['#0284C7','#34D399','#081B2E'],['#EA580C','#FACC15','#261105'],['#0F766E','#2DD4BF','#052422']]},
+  legal:{label:'Legal and consulting',tone:'classic',motifs:['scale','shield','peak'],
+    kw:['law','legal','advocate','attorney','lawyer','consult','compliance','notary','security','advisory'],
+    pals:[['#111827','#C9A227','#090D16'],['#581C3C','#E0A96D','#1C0913'],['#1E293B','#D97706','#0F172A']]},
+  fitness:{label:'Fitness and sport',tone:'modern',motifs:['bolt','flame','peak'],
+    kw:['gym','fitness','sport','yoga','athlet','workout','crossfit','nutrition','running','cycling','martial'],
+    pals:[['#E11D48','#F59E0B','#1F0A10'],['#EA580C','#FACC15','#261105'],['#3F6212','#84CC16','#142105']]},
+  auto:{label:'Engineering and auto',tone:'modern',motifs:['gear','bolt','shield'],
+    kw:['automobile','automotive','car','mechanic','manufactur','engineering','industrial','logistic','transport','machinery','tools','garage','repair','motor','tyre','vehicle'],
+    pals:[['#1E293B','#D97706','#0F172A'],['#E11D48','#F59E0B','#1F0A10'],['#1F4BFF','#14C8B0','#0B1220']]},
+  generic:{label:'General business',tone:'modern',motifs:['orbit','leafy','peak','spark'],kw:[],
+    pals:[['#1F4BFF','#14C8B0','#0B1220'],['#0F766E','#2DD4BF','#052422'],['#7C3AED','#06B6D4','#110B29']]}
+};
+
+const MOTIFS={
+  bolt:(p,s)=>`<path d="M58 6 L22 56 H45 L38 94 L78 40 H55Z" fill="${p}"/><path d="M58 6 L45 56 L55 40Z" fill="${s}"/>`,
+  leaf:(p,s)=>`<path d="M50 92 C16 72 14 34 50 8 C86 34 84 72 50 92Z" fill="${p}"/><path d="M50 84 V32" stroke="${s}" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M50 62 L68 46 M50 50 L34 38" stroke="${s}" stroke-width="4" stroke-linecap="round" fill="none"/>`,
+  leafy:(p,s)=>`<path d="M12 88 C12 46 40 18 84 14 C86 56 58 86 12 88Z" fill="${p}"/><path d="M12 88 C34 64 52 48 76 30" stroke="${s}" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  house:(p,s)=>`<path d="M10 48 L50 12 L90 48 V90 H10Z" fill="${p}"/><rect x="40" y="58" width="20" height="32" rx="2" fill="${s}"/>`,
+  cross:(p,s)=>`<rect x="38" y="10" width="24" height="80" rx="7" fill="${p}"/><rect x="10" y="38" width="80" height="24" rx="7" fill="${p}"/><circle cx="50" cy="50" r="9" fill="${s}"/>`,
+  heart:(p,s)=>`<path d="M50 90 C10 60 6 28 28 18 C40 13 50 22 50 30 C50 22 60 13 72 18 C94 28 90 60 50 90Z" fill="${p}"/><path d="M26 34 C28 28 34 25 40 27" stroke="${s}" stroke-width="5" stroke-linecap="round" fill="none"/>`,
+  bars:(p,s)=>`<rect x="12" y="56" width="20" height="34" rx="3" fill="${p}"/><rect x="40" y="36" width="20" height="54" rx="3" fill="${p}"/><rect x="68" y="12" width="20" height="78" rx="3" fill="${s}"/>`,
+  book:(p,s)=>`<path d="M6 24 Q28 14 50 28 V90 Q28 76 6 86Z" fill="${p}"/><path d="M94 24 Q72 14 50 28 V90 Q72 76 94 86Z" fill="${s}"/>`,
+  spark:(p,s)=>`<path d="M46 6 C50 34 62 46 90 50 C62 54 50 66 46 94 C42 66 30 54 2 50 C30 46 42 34 46 6Z" fill="${p}"/><circle cx="82" cy="20" r="9" fill="${s}"/>`,
+  diamond:(p,s)=>`<path d="M50 90 L8 38 L28 12 H72 L92 38Z" fill="${p}"/><path d="M8 38 H92 M34 38 L50 90 L66 38 L72 12 M34 38 L28 12" fill="none" stroke="${s}" stroke-width="4" stroke-linejoin="round"/>`,
+  mountain:(p,s)=>`<path d="M4 88 L36 30 L54 62 L66 44 L96 88Z" fill="${p}"/><path d="M36 30 L46 48 L36 43 L27 48Z" fill="${s}"/>`,
+  cup:(p,s)=>`<path d="M14 34 H68 V60 Q68 84 41 84 Q14 84 14 60Z" fill="${p}"/><path d="M68 42 H76 Q90 42 90 54 Q90 66 76 66 H67" fill="none" stroke="${p}" stroke-width="7" stroke-linecap="round"/><path d="M28 10 Q35 18 28 26 M44 10 Q51 18 44 26" fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round"/>`,
+  flame:(p,s)=>`<path d="M50 6 C58 28 80 38 80 62 C80 80 66 92 50 92 C34 92 20 80 20 62 C20 46 32 40 36 26 C42 32 44 38 44 44 C52 34 54 20 50 6Z" fill="${p}"/><path d="M50 92 C42 92 36 86 36 76 C36 66 46 62 50 52 C54 62 64 66 64 76 C64 86 58 92 50 92Z" fill="${s}"/>`,
+  compass:(p,s)=>`<circle cx="50" cy="50" r="40" fill="none" stroke="${p}" stroke-width="8"/><g transform="rotate(40 50 50)"><path d="M50 18 L62 50 H38Z" fill="${s}"/><path d="M50 82 L62 50 H38Z" fill="${p}"/></g><circle cx="50" cy="50" r="5" fill="${p}"/>`,
+  shield:(p,s)=>`<path d="M50 6 L88 20 V48 C88 70 72 84 50 94 C28 84 12 70 12 48 V20Z" fill="${p}"/><path d="M33 50 L45 62 L68 36" stroke="${s}" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`,
+  network:(p,s)=>`<path d="M50 50 L50 16 M50 50 L20 68 M50 50 L80 68" stroke="${p}" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="50" cy="50" r="14" fill="${s}"/><circle cx="50" cy="16" r="10" fill="${p}"/><circle cx="20" cy="68" r="10" fill="${p}"/><circle cx="80" cy="68" r="10" fill="${p}"/>`,
+  scale:(p,s)=>`<path d="M50 14 V86 M26 88 H74 M18 30 H82" stroke="${p}" stroke-width="7" stroke-linecap="round" fill="none"/><circle cx="50" cy="12" r="6" fill="${p}"/><path d="M18 30 L6 56 H30Z" fill="${s}"/><path d="M82 30 L70 56 H94Z" fill="${s}"/><path d="M4 56 Q18 74 32 56Z" fill="${s}"/><path d="M68 56 Q82 74 96 56Z" fill="${s}"/>`,
+  gear:(p,s)=>{let t='';for(let i=0;i<8;i++)t+=`<rect x="42" y="4" width="16" height="22" rx="3" fill="${p}" transform="rotate(${i*45} 50 50)"/>`;return t+`<circle cx="50" cy="50" r="34" fill="${p}"/><circle cx="50" cy="50" r="14" fill="${s}"/>`},
+  orbit:(p,s)=>`<ellipse cx="50" cy="50" rx="42" ry="16" fill="none" stroke="${s}" stroke-width="6" transform="rotate(-30 50 50)"/><circle cx="50" cy="50" r="19" fill="${p}"/><circle cx="86" cy="29" r="7" fill="${s}"/>`,
+  peak:(p,s)=>`<path d="M8 90 L46 10 L84 90Z" fill="${p}"/><path d="M52 90 L74 46 L96 90Z" fill="${s}"/>`
+};
+
+function icon(m,p,s,x,y,size){return `<g transform="translate(${r1(x)} ${r1(y)}) scale(${r1(size)/100})">${MOTIFS[m](p,s)}</g>`}
+
+const MC=(typeof document!=='undefined')?document.createElement('canvas').getContext('2d'):null;
+function tw(str,font,weight,size,track=0){
+  if(!MC)return str.length*size*0.56+str.length*track*size;
+  MC.font=`${weight} ${size}px '${font}', sans-serif`;
+  return MC.measureText(str).width+str.length*track*size;
+}
+function fit(str,font,weight,track,maxW,maxS,minS){
+  const w=tw(str,font,weight,100,track)||1;
+  return Math.max(minS,Math.min(maxS,maxW*100/w));
+}
+function T(x,y,str,o){
+  const g=(FONTS[o.font]||{}).g||'sans-serif';
+  const a=[`x="${r1(x)}"`,`y="${r1(y)}"`,`font-family="'${o.font}', ${g}"`,`font-size="${r1(o.size)}"`,`font-weight="${o.weight}"`,`fill="${o.fill}"`];
+  if(o.anchor)a.push(`text-anchor="${o.anchor}"`);
+  if(o.track)a.push(`letter-spacing="${r1(o.track*o.size)}"`);
+  if(o.op)a.push(`fill-opacity="${o.op}"`);
+  if(o.extra)a.push(o.extra);
+  return `<text ${a.join(' ')}>${o.html!==undefined?o.html:esc(str)}</text>`;
+}
+
+function detect(text){
+  const t=' '+text.toLowerCase().replace(/[^a-z0-9À-ɏ ]+/g,' ')+' ';
+  let best=null,bestScore=0,hits=[];
+  for(const key of Object.keys(INDUSTRIES)){
+    const ind=INDUSTRIES[key];let score=0,h=[];
+    for(const k of ind.kw){
+      const re=k.length<=3?new RegExp('(^|\\s)'+k+'(\\s|$)'):new RegExp('(^|\\s)'+k);
+      if(re.test(t)){score++;h.push(k)}
+    }
+    if(score>bestScore){best=key;bestScore=score;hits=h}
+  }
+  return {key:best||'generic',hits};
+}
+function initials(name){
+  const w=name.trim().split(/\s+/).filter(Boolean);
+  if(!w.length)return '?';
+  return (w.length>1?w[0][0]+w[1][0]:w[0][0]).toUpperCase();
+}
+
+let UID=0;
+function gradDef(id,c1,c2,angle=135){
+  const rad=(angle*Math.PI)/180;
+  const x2=r1(50+50*Math.cos(rad)),y2=r1(50+50*Math.sin(rad));
+  return `<linearGradient id="${id}" x1="0%" y1="0%" x2="${x2}%" y2="${y2}%"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/></linearGradient>`;
+}
+
+function theme(mode,pal,useGrad){
+  const [rawP,rawS,ink]=pal;
+  let p=rawP,s=rawS;
+  if(mode==='dark'){
+    const fix=c=>lum(c)<0.14?mix(c,'#ffffff',0.72):lum(c)<0.24?mix(c,'#ffffff',0.38):c;
+    p=fix(rawP);s=fix(rawS);
+  }
+  const gid='g'+(++UID);
+  const defs=useGrad?`<defs>${gradDef(gid,p,s,135)}</defs>`:'';
+  const pf=useGrad?`url(#${gid})`:p;
+  if(mode==='dark')return {mode,bg:'#0F1317',text:'#FFFFFF',p:pf,s,rawP:p,rawS:s,ink,defs};
+  if(mode==='tint')return {mode,bg:mix(rawP,'#ffffff',0.9),text:ink,p:pf,s,rawP:p,rawS:s,ink,defs};
+  return {mode:'light',bg:'#FFFFFF',text:ink,p:pf,s,rawP:p,rawS:s,ink,defs};
+}
+
+function makeCtx(input,v){
+  const ind=INDUSTRIES[input.industry]||INDUSTRIES.generic;
+  const toneKey=input.tone==='auto'?ind.tone:input.tone;
+  const tone=TONES[toneKey];
+  const pal=input.mood!=='auto'&&MOODS[input.mood]?MOODS[input.mood].pal:ind.pals[(hash(input.name)+v)%ind.pals.length];
+  return {ind,tone,toneKey,pal};
+}
+
+const disp=c=>c.font.up?c.input.name.toUpperCase():c.input.name;
+const tagOf=c=>c.input.tag.trim().slice(0,48).toUpperCase();
+const FW=c=>FONTS[c.font.f].w;
+
+function tileIcon(c,bg,s,x,y,size){
+  const ip=onColor(bg);
+  const is=Math.abs(lum(s)-lum(bg))>0.18?s:mix(ip,bg,0.35);
+  return icon(c.motif,ip,is,x+size*0.18,y+size*0.18,size*0.64);
+}
+
+/* --- 12 LOGO LAYOUTS (Support Solid & Gradient) --- */
+function layoutHorizontal(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=28,ic=70,gap=20,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,520,44,22);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const H=pad*2+ic,W=pad*2+ic+gap+Math.max(nW,tW),cap=ns*0.72;
+  let nb,tb;
+  if(tg){const block=cap+13+ts*0.72,top=H/2-block/2;nb=top+cap;tb=nb+13+ts*0.72}else nb=H/2+cap/2;
+  let inner=t.defs+icon(c.motif,t.p,t.s,pad,pad,ic)+T(pad+ic+gap,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track});
+  if(tg)inner+=T(pad+ic+gap,tb,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.62,track:.16});
+  return {w:W,h:H,inner};
+}
+function layoutStacked(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=30,ic=78,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,460,46,22);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const W=Math.max(260,Math.max(nW,tW,ic)+pad*2);
+  const nb=pad+ic+20+ns*0.72,tb=nb+16+ts*0.72;
+  const H=(tg?tb:nb+ns*0.2)+pad;
+  let inner=t.defs+icon(c.motif,t.p,t.s,(W-ic)/2,pad,ic)+T(W/2,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track,anchor:'middle'});
+  if(tg)inner+=T(W/2,tb,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.62,track:.16,anchor:'middle'});
+  return {w:W,h:H,inner};
+}
+function letterShape(c,t,x,y,sh){
+  const kind=(hash(c.input.name)+c.idx)%3,cx=x+sh/2,cy=y+sh/2;
+  let shape;
+  if(kind===0)shape=`<circle cx="${r1(cx)}" cy="${r1(cy)}" r="${sh/2}" fill="${t.p}"/>`;
+  else if(kind===1)shape=`<rect x="${x}" y="${y}" width="${sh}" height="${sh}" rx="${r1(sh*0.28)}" fill="${t.p}"/>`;
+  else{
+    const r=sh/2,pts=[0,1,2,3,4,5].map(i=>{const a=(-90+60*i)*Math.PI/180;return `${r1(cx+r*Math.cos(a))},${r1(cy+r*Math.sin(a))}`}).join(' ');
+    shape=`<polygon points="${pts}" fill="${t.p}" stroke="${t.p}" stroke-width="2" stroke-linejoin="round"/>`;
+  }
+  const ini=initials(c.input.name),w=FW(c),size=sh*(ini.length>1?0.4:0.52);
+  shape+=T(cx,cy+size*0.36,ini,{font:c.font.f,size,weight:w,fill:onColor(t.rawP),anchor:'middle'});
+  shape+=`<circle cx="${r1(x+sh*0.86)}" cy="${r1(y+sh*0.86)}" r="${r1(sh*0.11)}" fill="${t.s}" stroke="${t.bg}" stroke-width="3"/>`;
+  return shape;
+}
+function layoutLetter(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=28,sh=72,gap=20,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,520,40,20);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const H=pad*2+sh,W=pad*2+sh+gap+Math.max(nW,tW),cap=ns*0.72;
+  let nb,tb;
+  if(tg){const block=cap+13+ts*0.72,top=H/2-block/2;nb=top+cap;tb=nb+13+ts*0.72}else nb=H/2+cap/2;
+  let inner=t.defs+letterShape(c,t,pad,pad,sh)+T(pad+sh+gap,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track});
+  if(tg)inner+=T(pad+sh+gap,tb,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.62,track:.16});
+  return {w:W,h:H,inner};
+}
+function layoutWord(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=30,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,560,56,26);
+  const nW=tw(nm,f.f,w,ns,f.track),words=nm.split(' '),multi=words.length>1;
+  const ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const nb=pad+ns*0.72,barY=nb+ns*0.3;
+  const extra=multi?0:ns*0.3;
+  const W=pad*2+Math.max(nW+extra,tW,44);
+  let html;
+  if(multi)html=`<tspan fill="${t.text}">${esc(words[0])}</tspan><tspan fill="${t.p}"> ${esc(words.slice(1).join(' '))}</tspan>`;
+  else html=`<tspan fill="${t.text}">${esc(nm)}</tspan>`;
+  let inner=t.defs+T(pad,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track,html});
+  if(!multi){const r=ns*0.09;inner+=`<circle cx="${r1(pad+nW+ns*0.12+r)}" cy="${r1(nb-r)}" r="${r1(r)}" fill="${t.p}"/>`}
+  inner+=`<rect x="${pad}" y="${r1(barY)}" width="48" height="4" rx="2" fill="${t.p}"/>`;
+  let bottom=barY+4;
+  if(tg){const tb=barY+4+20;inner+=T(pad,tb,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.62,track:.16});bottom=tb}
+  return {w:W,h:bottom+pad,inner};
+}
+function layoutEmblem(c,t){
+  const id='arc'+(++UID),S=240,cx=120,cy=120,w=FW(c),f=c.font;
+  const nm=c.input.name.toUpperCase(),tg=tagOf(c),tr=Math.max(f.track,0.06);
+  const ns=fit(nm,f.f,w,tr,215,24,11);
+  const rT=84,rB=102;
+  const top=`M${cx-rT},${cy} A${rT},${rT} 0 0 1 ${cx+rT},${cy}`;
+  const bot=`M${cx-rB},${cy} A${rB},${rB} 0 0 0 ${cx+rB},${cy}`;
+  let inner=t.defs+`<defs><path id="${id}t" d="${top}"/><path id="${id}b" d="${bot}"/></defs>`;
+  inner+=`<circle cx="${cx}" cy="${cy}" r="112" fill="none" stroke="${t.p}" stroke-width="6"/>`;
+  inner+=`<circle cx="${cx}" cy="${cy}" r="74" fill="${mix(t.rawP,t.bg,0.88)}" stroke="${t.p}" stroke-width="2"/>`;
+  inner+=T(0,0,'',{font:f.f,size:ns,weight:w,fill:t.text,anchor:'middle',track:tr,html:`<textPath href="#${id}t" startOffset="50%">${esc(nm)}</textPath>`}).replace('x="0" y="0" ','');
+  if(tg){
+    const ts=fit(tg,'Inter',500,0.16,230,12,8);
+    inner+=T(0,0,'',{font:'Inter',size:ts,weight:500,fill:t.text,anchor:'middle',track:.16,html:`<textPath href="#${id}b" startOffset="50%">${esc(tg)}</textPath>`}).replace('x="0" y="0" ','');
+  }else{
+    inner+=`<circle cx="${cx-14}" cy="${cy+94}" r="3" fill="${t.s}"/><circle cx="${cx}" cy="${cy+97}" r="3" fill="${t.s}"/><circle cx="${cx+14}" cy="${cy+94}" r="3" fill="${t.s}"/>`;
+  }
+  inner+=`<circle cx="${cx-93}" cy="${cy}" r="4" fill="${t.s}"/><circle cx="${cx+93}" cy="${cy}" r="4" fill="${t.s}"/>`;
+  inner+=icon(c.motif,t.p,t.s,85,85,70);
+  return {w:S,h:S,inner};
+}
+function layoutTile(c,t){
+  const f=c.font,nm=c.input.name.toLowerCase(),tg=tagOf(c),pad=28,tile=72,gap=20,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track>0?0:f.track,480,40,20);
+  const tr=f.track>0?0:f.track;
+  const nW=tw(nm,f.f,w,ns,tr),ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const H=pad*2+tile,W=pad*2+tile+gap+Math.max(nW,tW),cap=ns*0.52;
+  let nb,tb;
+  if(tg){const block=cap+13+ts*0.72,top=H/2-block/2;nb=top+cap;tb=nb+13+ts*0.72}else nb=H/2+cap/2;
+  let inner=t.defs+`<rect x="${pad}" y="${pad}" width="${tile}" height="${tile}" rx="20" fill="${t.p}"/>`+tileIcon(c,t.rawP,t.rawS,pad,pad,tile);
+  inner+=T(pad+tile+gap,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:tr});
+  if(tg)inner+=T(pad+tile+gap,tb,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.62,track:.16});
+  return {w:W,h:H,inner};
+}
+function layoutCrest(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),W=260,H=230,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,190,26,13);
+  let inner=t.defs+`<path d="M50 18 H210 V115 C210 165 130 208 130 208 C130 208 50 165 50 115 Z" fill="${mix(t.rawP,t.bg,0.9)}" stroke="${t.p}" stroke-width="4"/>`;
+  inner+=`<path d="M60 28 H200 V112 C200 154 130 194 130 194 C130 194 60 154 60 112 Z" fill="none" stroke="${t.s}" stroke-width="1.5"/>`;
+  inner+=icon(c.motif,t.p,t.s,102,42,56);
+  inner+=T(130,130,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track,anchor:'middle'});
+  if(tg){
+    const ts=fit(tg,'Inter',500,0.14,150,10,7);
+    inner+=T(130,152,tg,{font:'Inter',size:ts,weight:500,fill:t.rawP,anchor:'middle',track:.14});
+  }
+  return {w:W,h:H,inner};
+}
+function layoutSplit(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=26,ic=64,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,480,42,20);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const textColW=Math.max(nW,tW),H=pad*2+ic+10,W=pad*2+ic+32+textColW;
+  const divX=pad+ic+16,textX=divX+16,cap=ns*0.72;
+  let nb,tb;
+  if(tg){const block=cap+12+ts*0.72,top=H/2-block/2;nb=top+cap;tb=nb+12+ts*0.72}else nb=H/2+cap/2;
+  let inner=t.defs+icon(c.motif,t.p,t.s,pad,(H-ic)/2,ic);
+  inner+=`<rect x="${divX}" y="${pad}" width="3.5" height="${H-pad*2}" rx="1.75" fill="${t.p}"/>`;
+  inner+=T(textX,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track});
+  if(tg)inner+=T(textX,tb,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.65,track:.16});
+  return {w:W,h:H,inner};
+}
+function layoutBoxed(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=32,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,500,40,20);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=11,tW=tg?tw(tg,'Inter',500,ts,0.18):0;
+  const boxW=Math.max(240,Math.max(nW,tW)+56),boxH=tg?112:86;
+  const W=boxW+pad*2,H=boxH+pad*2+24;
+  let inner=t.defs+`<rect x="${pad}" y="${pad+14}" width="${boxW}" height="${boxH}" rx="4" fill="none" stroke="${t.p}" stroke-width="3.5"/>`;
+  inner+=`<rect x="${W/2-24}" y="${pad-4}" width="48" height="36" rx="8" fill="${t.bg}"/>`;
+  inner+=icon(c.motif,t.p,t.s,W/2-18,pad-2,36);
+  const nb=pad+14+(tg?boxH*0.52:boxH*0.62);
+  inner+=T(W/2,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track,anchor:'middle'});
+  if(tg)inner+=T(W/2,nb+22,tg,{font:'Inter',size:ts,weight:500,fill:t.rawP,anchor:'middle',track:.18});
+  return {w:W,h:H,inner};
+}
+function layoutCornerMark(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=30,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,520,46,22);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=12,tW=tg?tw(tg,'Inter',500,ts,0.16):0;
+  const W=pad*2+Math.max(nW+42,tW),nb=pad+36+ns*0.72,H=(tg?nb+24:nb+12)+pad;
+  let inner=t.defs+T(pad,nb,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track});
+  inner+=icon(c.motif,t.p,t.s,pad+nW+6,pad,36);
+  if(tg)inner+=T(pad,nb+20,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.62,track:.16});
+  return {w:W,h:H,inner};
+}
+function layoutPillBadge(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=24,ic=48,w=FW(c);
+  const ns=fit(nm,f.f,w,f.track,460,36,18);
+  const nW=tw(nm,f.f,w,ns,f.track);
+  const pillW=ic+nW+56,pillH=84,W=pillW+pad*2,H=pillH+pad*2+(tg?26:0);
+  let inner=t.defs+`<rect x="${pad}" y="${pad}" width="${pillW}" height="${pillH}" rx="${pillH/2}" fill="${t.p}"/>`;
+  inner+=`<circle cx="${pad+42}" cy="${pad+42}" r="26" fill="${t.bg}"/>`;
+  inner+=icon(c.motif,t.p,t.s,pad+24,pad+24,36);
+  inner+=T(pad+80,pad+42+ns*0.26,nm,{font:f.f,size:ns,weight:w,fill:onColor(t.rawP),track:f.track});
+  if(tg)inner+=T(W/2,pad+pillH+22,tg,{font:'Inter',size:11,weight:500,fill:t.text,op:.65,anchor:'middle',track:.18});
+  return {w:W,h:H,inner};
+}
+function layoutMonogramStack(c,t){
+  const f=c.font,nm=disp(c),tg=tagOf(c),pad=28,w=FW(c);
+  const ini=initials(c.input.name);
+  const ns=fit(nm,f.f,w,f.track,460,34,18);
+  const nW=tw(nm,f.f,w,ns,f.track),ts=11,tW=tg?tw(tg,'Inter',500,ts,0.18):0;
+  const W=Math.max(260,Math.max(nW,tW)+pad*2),H=tg?205:182;
+  let inner=t.defs+`<circle cx="${W/2}" cy="64" r="38" fill="none" stroke="${t.p}" stroke-width="3.5"/>`;
+  inner+=`<circle cx="${W/2}" cy="64" r="31" fill="${mix(t.rawP,t.bg,0.88)}"/>`;
+  inner+=T(W/2,76,ini,{font:f.f,size:ini.length>1?30:38,weight:w,fill:t.rawP,anchor:'middle'});
+  inner+=`<line x1="${W/2-36}" y1="116" x2="${W/2+36}" y2="116" stroke="${t.p}" stroke-width="3" stroke-linecap="round"/>`;
+  inner+=T(W/2,148,nm,{font:f.f,size:ns,weight:w,fill:t.text,track:f.track,anchor:'middle'});
+  if(tg)inner+=T(W/2,170,tg,{font:'Inter',size:ts,weight:500,fill:t.text,op:.6,track:.18,anchor:'middle'});
+  return {w:W,h:H,inner};
+}
+
+function markOf(c,t){
+  let inner=t.defs+`<rect width="100" height="100" rx="24" fill="${t.p}"/>`;
+  if(c.id==='lettermark'){
+    const ini=initials(c.input.name),size=ini.length>1?44:56;
+    inner+=T(50,50+size*0.36,ini,{font:c.font.f,size,weight:FW(c),fill:onColor(t.rawP),anchor:'middle'});
+  }else inner+=tileIcon(c,t.rawP,t.rawS,0,0,100);
+  return {w:100,h:100,inner};
+}
+
+function buildConcepts(input,v){
+  const ctx=makeCtx(input,v);
+  const base=hash(input.name+input.desc)+v*7;
+  const pf=i=>{const f=ctx.tone.list[(base+i)%ctx.tone.list.length];return {f,track:ctx.tone.track,up:ctx.tone.up}};
+  const pm=i=>ctx.ind.motifs[(base+i)%ctx.ind.motifs.length];
+  const defs=[
+    ['horizontal','Symbol & wordmark',layoutHorizontal,0,0],
+    ['stacked','Stacked classic',layoutStacked,1,1],
+    ['split','Vertical divider',layoutSplit,2,2],
+    ['wordmark','Editorial wordmark',layoutWord,3,0],
+    ['crest','Heritage crest',layoutCrest,4,1],
+    ['pill','Modern pill badge',layoutPillBadge,5,2],
+    ['lettermark','Lettermark badge',layoutLetter,0,1],
+    ['boxed','Framed outline',layoutBoxed,1,2],
+    ['corner','Accent corner mark',layoutCornerMark,2,0],
+    ['emblem','Circular seal',layoutEmblem,3,1],
+    ['monostack','Monogram stack',layoutMonogramStack,4,2],
+    ['tile','App icon lockup',layoutTile,5,0]
+  ];
+  return defs.map((d,i)=>({id:d[0],label:d[1],draw:d[2],idx:i,font:pf(d[3]),motif:pm(d[4]),ctx,input}));
+}
+
+/* --- 18 SIGNATURE STYLES (Supports Solid & Gradient Ink) --- */
+const SIGS=[
+  {k:'script',f:'Great Vibes',label:'Formal cursive',note:'Upright loops, suits contracts',max:64,rot:-3,fl:1},
+  {k:'script',f:'Allura',label:'Copperplate flourish',note:'Traditional fountain pen script',max:66,rot:-2,fl:2},
+  {k:'script',f:'Mrs Saint Delafield',label:'Executive scrawl',note:'Fast, slanted, confident',max:92,rot:-5,fl:1},
+  {k:'script',f:'Herr Von Muellerhoff',label:'Elegant slant',note:'Light, narrow, aristocratic',max:84,rot:-4,fl:0},
+  {k:'script',f:'Sacramento',label:'Monoline casual',note:'Even stroke, friendly',max:60,rot:-2,fl:3},
+  {k:'script',f:'Yellowtail',label:'Retro brush',note:'Rounded and confident',max:56,rot:-3,fl:1},
+  {k:'script',f:'Mr Dafoe',label:'Bold marker',note:'Heavy expressive stroke',max:60,rot:-4,fl:0},
+  {k:'script',f:'Homemade Apple',label:'Natural ballpoint',note:'Authentic everyday hand',max:40,rot:-2,fl:0},
+  {k:'contrast',f:'Allura',label:'Initial + script',note:'Bold capital paired with script',max:62,rot:-2},
+  {k:'initials',f:'Great Vibes',label:'Circle monogram',note:'For approvals and page margins'},
+  {k:'hexmono',f:'Cinzel',label:'Crest monogram',note:'Architectural geometric frame'},
+  {k:'slash',f:'Playfair Display',label:'Editorial slash',note:'Modern studio / designer mark'},
+  {k:'wax',f:'Cormorant Garamond',label:'Wax seal impression',note:'Luxury packaging & certificates'},
+  {k:'esign',f:'Sacramento',label:'Digital e-signature',note:'Verified frame for PDFs & docs'},
+  {k:'stamp',f:'Cinzel',label:'Official stamp',note:'Formal block with title line'},
+  {k:'roundstamp',f:'Montserrat',label:'Circular studio seal',note:'Round ink stamp for documents'},
+  {k:'minimal',f:'Tenor Sans',label:'Architectural sign-off',note:'Clean spaced-out typography'},
+  {k:'underline',f:'Mr Dafoe',label:'Dynamic swoosh',note:'High-energy signature with tail'}
+];
+
+function sigInner(e,name,guide,i,pal,useGrad){
+  const W=360,H=150,F=FONTS[e.f];
+  const nm=(name||'').trim()||' ';
+  const gid='sg'+(++UID);
+  const defs=useGrad?`<defs>${gradDef(gid,pal[0],pal[1],120)}</defs>`:'';
+  const pen=useGrad?`url(#${gid})`:(i%2?'#14161B':'#17226B');
+  const accent=useGrad?`url(#${gid})`:pal[0];
+  let s=defs;
+
+  if(e.k==='script'){
+    const size=fit(nm,e.f,F.w,0,280,e.max,20),w=tw(nm,e.f,F.w,size,0);
+    if(guide)s+=`<path d="M24 114 H336" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>`+T(24,108,'x',{font:'Inter',size:13,weight:500,fill:'#94A3B8'});
+    let g=T(180,98,nm,{font:e.f,size,weight:F.w,fill:pen,anchor:'middle'});
+    const x0=180-w/2,x1=180+w/2;
+    if(e.fl===1)g+=`<path d="M${r1(x0)} 112 C${r1(x0+w*.25)} 103 ${r1(x0+w*.55)} 124 ${r1(x1+8)} 104" fill="none" stroke="${pen}" stroke-width="2" stroke-linecap="round"/>`;
+    if(e.fl===2)g+=`<path d="M${r1(x0-6)} 112 Q180 124 ${r1(x1+10)} 108 M${r1(x0+w*.2)} 119 Q180 127 ${r1(x1-w*.15)} 117" fill="none" stroke="${pen}" stroke-width="1.6" stroke-linecap="round"/>`;
+    if(e.fl===3)g+=`<path d="M${r1(x0)} 113 L${r1(x1+6)} 110" fill="none" stroke="${pen}" stroke-width="2" stroke-linecap="round"/>`;
+    s+=`<g transform="rotate(${e.rot} 180 90)">${g}</g>`;
+  }else if(e.k==='contrast'){
+    const first=nm[0]||'',rest=nm.slice(1);
+    const size=fit(nm,e.f,F.w,0,260,e.max,20);
+    s+=`<g transform="rotate(${e.rot} 180 90)">`
+      +T(180,96,'',{font:e.f,size,weight:F.w,fill:pen,anchor:'middle',
+        html:`<tspan font-family="'Playfair Display', serif" font-weight="700" font-size="${r1(size*0.95)}" fill="${accent}">${esc(first)}</tspan><tspan>${esc(rest)}</tspan>`})
+      +`</g>`;
+  }else if(e.k==='initials'){
+    const ini=initials(nm),size=ini.length>1?78:92;
+    s+=`<circle cx="180" cy="75" r="52" fill="none" stroke="${pen}" stroke-width="2.2"/>`
+      +`<circle cx="180" cy="75" r="47" fill="none" stroke="${pen}" stroke-width="0.8" stroke-dasharray="3 3"/>`
+      +T(180,75+size*0.22,ini,{font:e.f,size,weight:F.w,fill:pen,anchor:'middle'});
+  }else if(e.k==='hexmono'){
+    const ini=initials(nm);
+    s+=`<polygon points="180,18 230,46 230,104 180,132 130,104 130,46" fill="none" stroke="${pen}" stroke-width="2.4"/>`
+      +T(180,87,ini,{font:'Cinzel',size:36,weight:600,fill:pen,anchor:'middle',track:.08});
+  }else if(e.k==='slash'){
+    const parts=nm.split(/\s+/).filter(Boolean);
+    const a=(parts[0]||'?')[0].toUpperCase(),b=(parts[1]||parts[0]?.[1]||'').toUpperCase();
+    s+=T(152,72,a,{font:'Playfair Display',size:46,weight:700,fill:pen,anchor:'middle'})
+      +`<line x1="202" y1="34" x2="158" y2="116" stroke="${accent}" stroke-width="2.8" stroke-linecap="round"/>`
+      +(b?T(208,112,b,{font:'Playfair Display',size:46,weight:700,fill:pen,anchor:'middle'}):'');
+  }else if(e.k==='wax'){
+    const ini=initials(nm),col=useGrad?`url(#${gid})`:mix(pal[0],'#7F1D1D',0.55);
+    s+=`<circle cx="180" cy="75" r="52" fill="${col}"/>`
+      +`<circle cx="180" cy="75" r="43" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>`
+      +T(180,88,ini,{font:'Cormorant Garamond',size:38,weight:700,fill:'#FFFFFF',anchor:'middle',track:.06});
+  }else if(e.k==='esign'){
+    const size=fit(nm,e.f,F.w,0,220,46,18);
+    s+=`<path d="M56 34 H36 V116 H56" fill="none" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>`
+      +T(68,28,'SIGNED ELECTRONICALLY BY',{font:'Inter',size:9,weight:600,fill:pal[0],track:.14})
+      +T(68,84,nm,{font:e.f,size,weight:F.w,fill:pen})
+      +T(68,116,'VERIFIED DIGITAL MARK',{font:'Inter',size:9,weight:500,fill:'#64748B',track:.12});
+  }else if(e.k==='roundstamp'){
+    const col=useGrad?`url(#${gid})`:mix(pal[0],'#000000',0.15),ini=initials(nm);
+    s+=`<g transform="rotate(-6 180 75)"><circle cx="180" cy="75" r="54" fill="none" stroke="${col}" stroke-width="3.5"/>`
+      +`<circle cx="180" cy="75" r="46" fill="none" stroke="${col}" stroke-width="1.2"/>`
+      +T(180,84,ini,{font:'Montserrat',size:28,weight:700,fill:col,anchor:'middle',track:.08})
+      +T(180,104,'APPROVED',{font:'Inter',size:8,weight:600,fill:col,anchor:'middle',track:.22})+`</g>`;
+  }else if(e.k==='minimal'){
+    const up=nm.toUpperCase(),size=fit(up,'Tenor Sans',400,0.22,290,22,11);
+    s+=T(180,76,up,{font:'Tenor Sans',size,weight:400,fill:pen,anchor:'middle',track:.22})
+      +`<line x1="110" y1="92" x2="250" y2="92" stroke="${accent}" stroke-width="2"/>`;
+  }else if(e.k==='underline'){
+    const size=fit(nm,e.f,F.w,0,270,58,20),w=tw(nm,e.f,F.w,size,0);
+    s+=`<g transform="rotate(-4 180 85)">`
+      +T(180,92,nm,{font:e.f,size,weight:F.w,fill:pen,anchor:'middle'})
+      +`<path d="M${r1(180-w/2)} 106 Q180 96 ${r1(180+w/2+18)} 114 L${r1(180+w/2-12)} 118" fill="none" stroke="${accent}" stroke-width="2.5" stroke-linecap="round"/>`
+      +`</g>`;
+  }else{
+    const col=useGrad?`url(#${gid})`:mix(pal[0],'#000000',0.15),up=nm.toUpperCase(),size=fit(up,'Cinzel',F.w,0.06,236,28,12);
+    s+=`<g transform="rotate(-5 180 75)" opacity=".92"><rect x="34" y="30" width="292" height="90" rx="6" fill="none" stroke="${col}" stroke-width="4"/><rect x="42" y="38" width="276" height="74" rx="3" fill="none" stroke="${col}" stroke-width="1.5"/>`
+      +T(180,76,up,{font:'Cinzel',size,weight:F.w,fill:col,anchor:'middle',track:.06})
+      +T(180,100,'AUTHORISED SIGNATORY',{font:'Inter',size:10,weight:500,fill:col,anchor:'middle',track:.2})+`</g>`;
+  }
+  return {w:W,h:H,inner:s};
+}
+
+function svgDisplay(d,label){
+  return `<svg viewBox="0 0 ${r1(d.w)} ${r1(d.h)}" role="img" aria-label="${esc(label)}" preserveAspectRatio="xMidYMid meet">${d.inner}</svg>`;
+}
+function svgExport(d,bg,fams){
+  const q=[...new Set(fams)].map(f=>FONTS[f].q).join('&amp;family=');
+  const imp=`https://fonts.googleapis.com/css2?family=${q}&amp;display=swap`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${r1(d.w)} ${r1(d.h)}" width="${Math.round(d.w*2)}" height="${Math.round(d.h*2)}"><style>@import url('${imp}');</style>${bg?`<rect width="100%" height="100%" fill="${bg}"/>`:''}${d.inner}</svg>`;
+}
+
+const STANDALONE=true;
+const el=id=>document.getElementById(id);
+const S={variation:0,bg:'light',fill:'gradient',cardTheme:'ivory',cardStyle:'heritage',cardOrient:'landscape',selected:'horizontal',concepts:[],input:null,token:0,example:true,sigTouched:false};
+
+(function fillIndustries(){
+  const sel=el('f-industry');
+  Object.keys(INDUSTRIES).forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=INDUSTRIES[k].label;sel.appendChild(o)});
+})();
+
+function readInput(){
+  const name=el('f-name').value.trim(),tag=el('f-tag').value.trim(),desc=el('f-desc').value.trim();
+  if(!name){el('f-err').textContent='Enter a company name to design a logo.';el('f-name').focus();return null}
+  el('f-err').textContent='';
+  const det=detect(name+' '+desc+' '+tag);
+  let industry=el('f-industry').value,hits=[];
+  if(industry==='auto'){industry=det.key;hits=det.hits}
+  return {name,tag,desc,industry,tone:el('f-tone').value,mood:el('f-mood').value,hits};
+}
+
+async function ensureFonts(list){
+  if(!document.fonts||!document.fonts.load)return;
+  const jobs=list.map(([f,w,t])=>document.fonts.load(`${w} 40px "${f}"`,t).catch(()=>null));
+  await Promise.race([Promise.all(jobs),new Promise(r=>setTimeout(r,2500))]);
+}
+
+function selectedConcept(){return S.concepts.find(c=>c.id===S.selected)||S.concepts[0]}
+function dlButton(act){return STANDALONE?`<button class="btn sm" type="button" data-act="${act}">Download</button>`:''}
+
+function renderStatus(){
+  const c=S.concepts[0],i=S.input;if(!c)return;
+  const hits=i.hits.slice(0,3);
+  const moodLabel=i.mood!=='auto'&&MOODS[i.mood]?MOODS[i.mood].label:'industry palette';
+  const read=`Read as ${c.ctx.ind.label.toLowerCase()}${hits.length?' (matched '+hits.join(', ')+')':''}. ${c.ctx.tone.label} type, ${moodLabel} (${S.fill}).`;
+  el('status').textContent=read+' Select any logo to preview it in the Brand Kit and Designer Cards.';
+  el('example-note').hidden=!S.example;
+}
+function renderGrid(){
+  const useGrad=S.fill==='gradient';
+  el('grid').innerHTML=S.concepts.map(c=>{
+    const t=theme(S.bg,c.ctx.pal,useGrad),d=c.draw(c,t),sel=c.id===S.selected;
+    return `<article class="card" data-id="${c.id}" data-selected="${sel}">
+      <button class="pick" type="button" data-act="pick" aria-pressed="${sel}" aria-label="Select the ${esc(c.label)} concept"><div class="cv" style="background:${t.bg}">${svgDisplay(d,c.label+' logo for '+c.input.name)}</div></button>
+      <div class="foot"><div><b>${esc(c.label)}</b><span>${esc(c.font.f)}</span></div><div class="acts"><button class="btn sm" type="button" data-act="copy">Copy SVG</button>${dlButton('dl')}</div></div>
+    </article>`;
+  }).join('');
+}
+function renderKit(){
+  const c=selectedConcept();if(!c)return;
+  const useGrad=S.fill==='gradient';
+  const L=theme('light',c.ctx.pal,useGrad),D=theme('dark',c.ctx.pal,useGrad);
+  el('kit-light').innerHTML=svgDisplay(c.draw(c,L),c.label+' on white');
+  el('kit-dark').innerHTML=svgDisplay(c.draw(c,D),c.label+' on dark');
+  const m=markOf(c,L);
+  el('kit-icon').innerHTML=[88,52,28].map(s=>`<svg viewBox="0 0 100 100" width="${s}" height="${s}" role="img" aria-label="App icon ${s} pixels">${m.inner}</svg>`).join('');
+  const [p,s,ink]=c.ctx.pal;
+  const sw=[
+    ['Primary',p,p],
+    ['Accent',s,s],
+    ['Brand Gradient',`${p} → ${s}`,`linear-gradient(135deg,${p},${s})`],
+    ['Ink',ink,ink],
+    ['Soft Tint',mix(p,'#ffffff',0.9),mix(p,'#ffffff',0.9)]
+  ];
+  el('palette').innerHTML=sw.map(([n,val,bg])=>`<button class="swatch" type="button" data-hex="${val}" aria-label="Copy ${n} ${val}"><i style="background:${bg}"></i><b>${n}</b><span>${val.toUpperCase()}</span></button>`).join('');
+  el('fonts-line').textContent='Logo type: '+c.font.f+'. Supporting type: Inter. Click any swatch to copy its color code.';
+  const gDot=el('pad-grad-dot');
+  if(gDot)gDot.style.background=`linear-gradient(135deg,${p},${s})`;
+  const padDefs=el('pad-defs');
+  if(padDefs)padDefs.innerHTML=gradDef('pad-brand-grad',p,s,120);
+}
+function renderSigs(){
+  const name=el('sig-name').value,pal=(selectedConcept()||{ctx:{pal:['#1F4BFF','#14C8B0']}}).ctx.pal;
+  const useGrad=S.fill==='gradient';
+  el('sig-grid').innerHTML=SIGS.map((e,i)=>{
+    const d=sigInner(e,name,true,i,pal,useGrad);
+    return `<article class="card" data-i="${i}"><div class="sigcv">${svgDisplay(d,e.label+' signature')}</div>
+      <div class="foot"><div><b>${esc(e.label)}</b><span>${esc(e.note)}</span></div><div class="acts"><button class="btn sm" type="button" data-act="copy-sig">Copy SVG</button>${dlButton('dl-sig')}</div></div></article>`;
+  }).join('');
+}
+
+/* --- 5 DESIGNER CARDS IN 6 STYLES & 2 ORIENTATIONS (LANDSCAPE / PORTRAIT) --- */
+function cardPalette(c){
+  const [p,s,ink]=c.ctx.pal;
+  const gid='cg'+(++UID),bgGid='cbg'+(++UID);
+  const fp=lum(p)<0.18?mix(p,'#FFFFFF',0.55):p;
+  const fs=lum(s)<0.18?mix(s,'#FFFFFF',0.55):s;
+  const gradP=S.fill==='gradient'?`url(#${gid})`:(S.cardTheme==='dark'?fp:p);
+
+  if(S.cardTheme==='dark'){
+    const defs=`<defs>${gradDef(gid,fp,fs,135)}</defs>`;
+    return {bg:'#11161C',text:'#F8FAFC',sub:'#94A3B8',p:gradP,s:fs,rawP:fp,rawS:fs,defs,isDark:true};
+  }
+  if(S.cardTheme==='gradient'){
+    const defs=`<defs>${gradDef(gid,p,s,135)}${gradDef(bgGid,mix(p,'#FFFFFF',0.86),mix(s,'#FFFFFF',0.84),135)}</defs>`;
+    return {bg:`url(#${bgGid})`,text:ink,sub:mix(ink,'#FFFFFF',0.38),p:gradP,s,rawP:p,rawS:s,defs,isDark:false};
+  }
+  if(S.cardTheme==='tint'){
+    const defs=`<defs>${gradDef(gid,p,s,135)}</defs>`;
+    return {bg:mix(p,'#FFFFFF',0.91),text:ink,sub:mix(ink,'#FFFFFF',0.42),p:gradP,s,rawP:p,rawS:s,defs,isDark:false};
+  }
+  const defs=`<defs>${gradDef(gid,p,s,135)}</defs>`;
+  return {bg:'#FCFBF8',text:ink,sub:'#55646C',p:gradP,s,rawP:p,rawS:s,defs,isDark:false};
+}
+
+function cardFrame(W,H,ct){
+  const st=S.cardStyle;
+  let f=ct.defs+`<rect width="${W}" height="${H}" rx="12" fill="${ct.bg}"/>`;
+  if(st==='heritage'){
+    f+=`<rect x="14" y="14" width="${W-28}" height="${H-28}" rx="8" fill="none" stroke="${ct.p}" stroke-width="2.2"/>`;
+    f+=`<rect x="20" y="20" width="${W-40}" height="${H-40}" rx="5" fill="none" stroke="${ct.s}" stroke-width="1"/>`;
+    f+=`<path d="M28 42 V28 H42 M${W-42} 28 H${W-28} V42 M28 ${H-42} V${H-28} H42 M${W-42} ${H-28} H${W-28} V${H-42}" fill="none" stroke="${ct.p}" stroke-width="2.5"/>`;
+  }else if(st==='modern'){
+    f+=`<rect x="0" y="0" width="14" height="${H}" fill="${ct.p}"/>`;
+    f+=`<rect x="14" y="0" width="4" height="${H}" fill="${ct.s}"/>`;
+    f+=`<line x1="36" y1="22" x2="${W-22}" y2="22" stroke="${ct.p}" stroke-opacity="0.25" stroke-width="1.5"/>`;
+  }else if(st==='luxury'){
+    f+=`<rect x="18" y="18" width="${W-36}" height="${H-36}" fill="none" stroke="${ct.p}" stroke-width="1.2"/>`;
+    f+=`<line x1="${W/2-60}" y1="18" x2="${W/2+60}" y2="18" stroke="${ct.p}" stroke-width="3.5"/>`;
+    f+=`<line x1="${W/2-60}" y1="${H-18}" x2="${W/2+60}" y2="${H-18}" stroke="${ct.p}" stroke-width="3.5"/>`;
+  }else if(st==='playful'){
+    f+=`<rect x="10" y="10" width="${W-20}" height="${H-20}" rx="22" fill="none" stroke="${ct.p}" stroke-width="5"/>`;
+    f+=`<circle cx="${W-34}" cy="34" r="10" fill="${ct.s}"/><circle cx="34" cy="${H-34}" r="7" fill="${ct.p}"/>`;
+  }else if(st==='minimal'){
+    f+=`<circle cx="${W/2}" cy="18" r="3.5" fill="${ct.p}"/>`;
+  }else if(st==='deco'){
+    f+=`<polygon points="34,14 ${W-34},14 ${W-14},34 ${W-14},${H-34} ${W-34},${H-14} 34,${H-14} 14,${H-34} 14,34" fill="none" stroke="${ct.p}" stroke-width="2.5"/>`;
+    f+=`<polygon points="38,20 ${W-38},20 ${W-20},38 ${W-20},${H-38} ${W-38},${H-20} 38,${H-20} 20,${H-38} 20,38" fill="none" stroke="${ct.s}" stroke-width="1"/>`;
+  }
+  return f;
+}
+
+function cardHeadFont(c){
+  const st=S.cardStyle;
+  if(st==='heritage'||st==='deco')return 'Cinzel';
+  if(st==='modern'||st==='minimal')return 'Space Grotesk';
+  if(st==='luxury')return 'Cormorant Garamond';
+  if(st==='playful')return 'Fredoka';
+  return c.font.f;
+}
+
+function buildInviteCard(c){
+  const ct=cardPalette(c),isP=S.cardOrient==='portrait',W=isP?360:540,H=isP?520:340,hf=cardHeadFont(c);
+  const ev=el('card-event').value.trim()||'You Are Invited';
+  const when=el('card-when').value.trim()||'Date, Time & Venue';
+  const signer=el('sig-name').value.trim()||c.input.name;
+  const evSize=fit(ev,hf,700,0,isP?280:410,isP?32:30,16);
+  const whenSize=fit(when,'Inter',500,0.06,isP?290:430,12.5,9);
+  const sigSize=fit(signer,'Great Vibes',400,0,isP?230:260,36,20);
+
+  let inner=cardFrame(W,H,ct);
+  if(isP){
+    inner+=icon(c.motif,ct.p,ct.s,W/2-26,54,52);
+    inner+=T(W/2,134,c.input.name.toUpperCase(),{font:'Inter',size:11,weight:600,fill:ct.rawP,anchor:'middle',track:.22});
+    inner+=T(W/2,174,'YOU ARE CORDIALLY INVITED TO',{font:'Inter',size:9.5,weight:500,fill:ct.sub,anchor:'middle',track:.18});
+    inner+=T(W/2,226,ev,{font:hf,size:evSize,weight:700,fill:ct.text,anchor:'middle'});
+    inner+=`<circle cx="${W/2}" cy="252" r="3.5" fill="${ct.s}"/><line x1="${W/2-54}" y1="252" x2="${W/2-14}" y2="252" stroke="${ct.s}" stroke-width="1.5"/><line x1="${W/2+14}" y1="252" x2="${W/2+54}" y2="252" stroke="${ct.s}" stroke-width="1.5"/>`;
+    inner+=T(W/2,288,when,{font:'Inter',size:whenSize,weight:500,fill:ct.text,anchor:'middle',track:.06});
+    inner+=T(W/2,412,signer,{font:'Great Vibes',size:sigSize,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=T(W/2,438,'HOST & FOUNDER',{font:'Inter',size:9,weight:600,fill:ct.sub,anchor:'middle',track:.22});
+  }else{
+    inner+=icon(c.motif,ct.p,ct.s,W/2-21,34,42);
+    inner+=T(W/2,96,c.input.name.toUpperCase(),{font:'Inter',size:10.5,weight:600,fill:ct.rawP,anchor:'middle',track:.22});
+    inner+=T(W/2,122,'YOU ARE CORDIALLY INVITED TO',{font:'Inter',size:9,weight:500,fill:ct.sub,anchor:'middle',track:.18});
+    inner+=T(W/2,164,ev,{font:hf,size:evSize,weight:700,fill:ct.text,anchor:'middle'});
+    inner+=`<circle cx="${W/2}" cy="182" r="3" fill="${ct.s}"/><line x1="${W/2-48}" y1="182" x2="${W/2-12}" y2="182" stroke="${ct.s}" stroke-width="1.5"/><line x1="${W/2+12}" y1="182" x2="${W/2+48}" y2="182" stroke="${ct.s}" stroke-width="1.5"/>`;
+    inner+=T(W/2,208,when,{font:'Inter',size:whenSize,weight:500,fill:ct.text,anchor:'middle',track:.06});
+    inner+=T(W/2,266,signer,{font:'Great Vibes',size:sigSize,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=T(W/2,290,'HOST & FOUNDER',{font:'Inter',size:8.5,weight:600,fill:ct.sub,anchor:'middle',track:.22});
+  }
+  return {w:W,h:H,inner};
+}
+
+function buildThankYouCard(c){
+  const ct=cardPalette(c),isP=S.cardOrient==='portrait',W=isP?360:540,H=isP?520:340,hf=cardHeadFont(c);
+  const msg=el('card-thanks').value.trim()||'Thank you for supporting our craft.';
+  const signer=el('sig-name').value.trim()||c.input.name;
+  const words=msg.split(/\s+/),mid=Math.ceil(words.length/2);
+  const line1=words.slice(0,mid).join(' '),line2=words.slice(mid).join(' ');
+  const sigSize=fit(signer,'Allura',400,0,isP?240:220,36,18);
+  const leftBg=ct.rawP,leftFg=onColor(leftBg);
+
+  let inner=cardFrame(W,H,ct);
+  if(isP){
+    inner+=`<path d="M12 0 H${W-12} Q${W} 0 ${W} 12 V168 H0 V12 Q0 0 12 0 Z" fill="${ct.p}"/>`;
+    inner+=tileIcon(c,leftBg,ct.rawS,W/2-28,28,56);
+    inner+=T(W/2,118,c.input.name.toUpperCase(),{font:hf,size:fit(c.input.name.toUpperCase(),hf,700,0.16,280,15,10),weight:700,fill:leftFg,anchor:'middle',track:.16});
+    inner+=`<line x1="${W/2-30}" y1="136" x2="${W/2+30}" y2="136" stroke="${leftFg}" stroke-opacity="0.45" stroke-width="2"/>`;
+    inner+=T(W/2,246,'Thank You',{font:'Great Vibes',size:56,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=`<line x1="${W/2-80}" y1="266" x2="${W/2+80}" y2="266" stroke="${ct.s}" stroke-width="1.5"/>`;
+    inner+=T(W/2,306,line1,{font:'Inter',size:13,weight:500,fill:ct.text,anchor:'middle'});
+    if(line2)inner+=T(W/2,328,line2,{font:'Inter',size:13,weight:500,fill:ct.text,anchor:'middle'});
+    inner+=T(W/2,424,signer,{font:'Allura',size:sigSize,weight:400,fill:ct.text,anchor:'middle'});
+    inner+=T(W/2,450,'WITH WARM REGARDS',{font:'Inter',size:9,weight:600,fill:ct.sub,anchor:'middle',track:.2});
+  }else{
+    inner+=`<path d="M12 0 H188 V${H} H12 Q0 ${H} 0 ${H-12} V12 Q0 0 12 0 Z" fill="${ct.p}"/>`;
+    inner+=tileIcon(c,leftBg,ct.rawS,64,98,60);
+    inner+=T(94,186,c.input.name.toUpperCase(),{font:hf,size:fit(c.input.name.toUpperCase(),hf,700,0.14,150,14,9),weight:700,fill:leftFg,anchor:'middle',track:.14});
+    inner+=`<line x1="68" y1="202" x2="120" y2="202" stroke="${leftFg}" stroke-opacity="0.45" stroke-width="2"/>`;
+    inner+=T(364,106,'Thank You',{font:'Great Vibes',size:54,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=`<line x1="254" y1="124" x2="474" y2="124" stroke="${ct.s}" stroke-width="1.5"/>`;
+    inner+=T(364,156,line1,{font:'Inter',size:12.5,weight:500,fill:ct.text,anchor:'middle'});
+    if(line2)inner+=T(364,176,line2,{font:'Inter',size:12.5,weight:500,fill:ct.text,anchor:'middle'});
+    inner+=T(364,244,signer,{font:'Allura',size:sigSize,weight:400,fill:ct.text,anchor:'middle'});
+    inner+=T(364,268,'WITH WARM REGARDS',{font:'Inter',size:8.5,weight:600,fill:ct.sub,anchor:'middle',track:.2});
+  }
+  return {w:W,h:H,inner};
+}
+
+function buildBusinessCard(c){
+  const ct=cardPalette(c),isP=S.cardOrient==='portrait',W=isP?360:540,H=isP?520:340,hf=cardHeadFont(c);
+  const signer=el('sig-name').value.trim()||c.input.name;
+  const role=el('card-role').value.trim()||'Founder & Creative Director';
+  const contact=el('card-contact').value.trim()||'hello@brand.com';
+  const sigSize=fit(signer,'Sacramento',400,0,isP?220:180,34,18);
+
+  let inner=cardFrame(W,H,ct);
+  if(isP){
+    inner+=icon(c.motif,ct.p,ct.s,W/2-26,52,52);
+    inner+=T(W/2,130,c.input.name,{font:hf,size:fit(c.input.name,hf,700,0,280,22,14),weight:700,fill:ct.text,anchor:'middle'});
+    if(c.input.tag)inner+=T(W/2,150,c.input.tag.toUpperCase(),{font:'Inter',size:8.5,weight:500,fill:ct.sub,anchor:'middle',track:.16});
+    inner+=`<line x1="56" y1="184" x2="${W-56}" y2="184" stroke="${ct.rawP}" stroke-opacity="0.25" stroke-width="1"/>`;
+    inner+=T(W/2,236,signer,{font:hf,size:fit(signer,hf,700,0,270,22,14),weight:700,fill:ct.text,anchor:'middle'});
+    inner+=T(W/2,260,role.toUpperCase(),{font:'Inter',size:9.5,weight:600,fill:ct.rawP,anchor:'middle',track:.14});
+    inner+=T(W/2,312,contact,{font:'Inter',size:11.5,weight:500,fill:ct.sub,anchor:'middle'});
+    inner+=T(W/2,418,signer,{font:'Sacramento',size:sigSize,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=`<line x1="${W/2-75}" y1="432" x2="${W/2+75}" y2="432" stroke="${ct.s}" stroke-width="1.5"/>`;
+    inner+=T(W/2,450,'SIGNATURE',{font:'Inter',size:8,weight:600,fill:ct.sub,anchor:'middle',track:.2});
+  }else{
+    inner+=icon(c.motif,ct.p,ct.s,44,36,44);
+    inner+=T(100,56,c.input.name,{font:hf,size:fit(c.input.name,hf,700,0,240,20,13),weight:700,fill:ct.text});
+    if(c.input.tag)inner+=T(100,74,c.input.tag.toUpperCase(),{font:'Inter',size:8.5,weight:500,fill:ct.sub,track:.16});
+    inner+=`<line x1="44" y1="106" x2="496" y2="106" stroke="${ct.rawP}" stroke-opacity="0.22" stroke-width="1"/>`;
+    inner+=T(44,158,signer,{font:hf,size:fit(signer,hf,700,0,230,22,14),weight:700,fill:ct.text});
+    inner+=T(44,180,role.toUpperCase(),{font:'Inter',size:9.5,weight:600,fill:ct.rawP,track:.14});
+    inner+=T(44,262,contact,{font:'Inter',size:11.5,weight:500,fill:ct.sub});
+    inner+=T(415,244,signer,{font:'Sacramento',size:sigSize,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=`<line x1="340" y1="256" x2="490" y2="256" stroke="${ct.s}" stroke-width="1.5"/>`;
+    inner+=T(415,274,'SIGNATURE',{font:'Inter',size:8,weight:600,fill:ct.sub,anchor:'middle',track:.2});
+  }
+  return {w:W,h:H,inner};
+}
+
+function buildVoucherCard(c){
+  const ct=cardPalette(c),isP=S.cardOrient==='portrait',W=isP?360:540,H=isP?520:340,hf=cardHeadFont(c);
+  const offer=el('card-offer').value.trim()||'VIP Guest Pass · 20% Privilege';
+  const signer=el('sig-name').value.trim()||c.input.name;
+  const offerSize=fit(offer,hf,700,0,isP?260:310,22,13);
+  const sigSize=fit(signer,'Yellowtail',400,0,isP?210:170,28,16);
+
+  let inner=cardFrame(W,H,ct);
+  if(isP){
+    inner+=`<rect x="${W/2-26}" y="24" width="52" height="8" rx="4" fill="#DCE4EC"/>`;
+    inner+=`<rect x="${W/2-38}" y="54" width="76" height="76" rx="18" fill="${ct.p}"/>`+tileIcon(c,ct.rawP,ct.rawS,W/2-38,54,76);
+    inner+=T(W/2,162,'EXCLUSIVE PRIVILEGE PASS',{font:'Inter',size:9.5,weight:600,fill:ct.rawP,anchor:'middle',track:.2});
+    inner+=T(W/2,196,c.input.name,{font:hf,size:fit(c.input.name,hf,700,0,280,24,14),weight:700,fill:ct.text,anchor:'middle'});
+    inner+=`<rect x="36" y="218" width="${W-72}" height="58" rx="10" fill="${mix(ct.rawP,ct.isDark?'#11161C':'#FFFFFF',0.86)}"/>`;
+    inner+=T(W/2,253,offer,{font:hf,size:offerSize,weight:700,fill:ct.rawP,anchor:'middle'});
+    inner+=T(W/2,318,signer,{font:'Yellowtail',size:sigSize,weight:400,fill:ct.p,anchor:'middle'});
+    inner+=T(W/2,338,'AUTHORISED BY',{font:'Inter',size:8,weight:600,fill:ct.sub,anchor:'middle',track:.18});
+    inner+=`<line x1="22" y1="382" x2="${W-22}" y2="382" stroke="${ct.s}" stroke-width="2" stroke-dasharray="5 5"/>`;
+    inner+=T(W/2,430,'ADMIT ONE · VIP ACCESS',{font:'Cinzel',size:14,weight:600,fill:ct.text,anchor:'middle',track:.14});
+    inner+=T(W/2,454,'SERIAL NO. 001',{font:'Inter',size:9.5,weight:600,fill:ct.s,anchor:'middle',track:.18});
+  }else{
+    inner+=`<line x1="380" y1="18" x2="380" y2="${H-18}" stroke="${ct.s}" stroke-width="2" stroke-dasharray="5 5"/>`;
+    inner+=T(44,62,'EXCLUSIVE PRIVILEGE PASS',{font:'Inter',size:9.5,weight:600,fill:ct.rawP,track:.2});
+    inner+=T(44,98,c.input.name,{font:hf,size:fit(c.input.name,hf,700,0,310,24,14),weight:700,fill:ct.text});
+    inner+=`<rect x="44" y="118" width="312" height="58" rx="10" fill="${mix(ct.rawP,ct.isDark?'#11161C':'#FFFFFF',0.86)}"/>`;
+    inner+=T(200,153,offer,{font:hf,size:offerSize,weight:700,fill:ct.rawP,anchor:'middle'});
+    inner+=T(44,212,'Present this card in-studio or online to redeem your privilege.',{font:'Inter',size:10.5,weight:400,fill:ct.sub});
+    inner+=T(44,268,signer,{font:'Yellowtail',size:sigSize,weight:400,fill:ct.p});
+    inner+=T(44,288,'AUTHORISED BY',{font:'Inter',size:8,weight:600,fill:ct.sub,track:.18});
+    inner+=`<rect x="415" y="92" width="84" height="84" rx="20" fill="${ct.p}"/>`+tileIcon(c,ct.rawP,ct.rawS,415,92,84);
+    inner+=T(457,208,'ADMIT ONE',{font:'Cinzel',size:12,weight:600,fill:ct.text,anchor:'middle',track:.12});
+    inner+=T(457,228,'NO. 001',{font:'Inter',size:9.5,weight:600,fill:ct.s,anchor:'middle',track:.16});
+  }
+  return {w:W,h:H,inner};
+}
+
+function buildCertificateCard(c){
+  const ct=cardPalette(c),isP=S.cardOrient==='portrait',W=isP?360:540,H=isP?520:340,hf=cardHeadFont(c);
+  const signer=el('sig-name').value.trim()||c.input.name;
+  const role=el('card-role').value.trim()||'Founder & Creative Director';
+  const sealCol=S.fill==='gradient'?ct.p:mix(ct.rawP,'#7F1D1D',0.45);
+  const ini=initials(c.input.name);
+
+  let inner=cardFrame(W,H,ct);
+  if(isP){
+    inner+=icon(c.motif,ct.p,ct.s,W/2-22,48,44);
+    inner+=T(W/2,124,'CERTIFICATE OF',{font:'Cinzel',size:15,weight:600,fill:ct.rawP,anchor:'middle',track:.18});
+    inner+=T(W/2,146,'AUTHENTICITY',{font:'Cinzel',size:18,weight:600,fill:ct.rawP,anchor:'middle',track:.18});
+    inner+=T(W/2,178,'ISSUED OFFICIALLY BY',{font:'Inter',size:8.5,weight:600,fill:ct.sub,anchor:'middle',track:.22});
+    inner+=T(W/2,222,c.input.name,{font:hf,size:fit(c.input.name,hf,700,0,280,26,15),weight:700,fill:ct.text,anchor:'middle'});
+    inner+=T(W/2,262,'This certifies that the bearer holds an',{font:'Inter',size:10.5,weight:400,fill:ct.sub,anchor:'middle'});
+    inner+=T(W/2,280,'authentic original creation crafted under',{font:'Inter',size:10.5,weight:400,fill:ct.sub,anchor:'middle'});
+    inner+=T(W/2,298,'our official brand standards.',{font:'Inter',size:10.5,weight:400,fill:ct.sub,anchor:'middle'});
+    inner+=`<circle cx="${W/2}" cy="356" r="32" fill="${sealCol}"/>`;
+    inner+=`<circle cx="${W/2}" cy="356" r="25" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>`;
+    inner+=T(W/2,364,ini,{font:'Cormorant Garamond',size:21,weight:700,fill:'#FFFFFF',anchor:'middle',track:.06});
+    inner+=T(W/2,436,signer,{font:'Great Vibes',size:fit(signer,'Great Vibes',400,0,220,32,18),weight:400,fill:ct.text,anchor:'middle'});
+    inner+=`<line x1="90" y1="448" x2="${W-90}" y2="448" stroke="${ct.sub}" stroke-width="1"/>`;
+    inner+=T(W/2,466,role.toUpperCase(),{font:'Inter',size:8,weight:600,fill:ct.sub,anchor:'middle',track:.16});
+  }else{
+    inner+=icon(c.motif,ct.p,ct.s,W/2-18,32,36);
+    inner+=T(W/2,92,'CERTIFICATE OF AUTHENTICITY',{font:'Cinzel',size:16,weight:600,fill:ct.rawP,anchor:'middle',track:.16});
+    inner+=T(W/2,116,'ISSUED OFFICIALLY BY',{font:'Inter',size:8.5,weight:600,fill:ct.sub,anchor:'middle',track:.22});
+    inner+=T(W/2,154,c.input.name,{font:hf,size:fit(c.input.name,hf,700,0,400,28,16),weight:700,fill:ct.text,anchor:'middle'});
+    inner+=T(W/2,184,'This certifies that the bearer holds an authentic original creation crafted under our brand standards.',{font:'Inter',size:10.5,weight:400,fill:ct.sub,anchor:'middle'});
+    inner+=T(155,258,signer,{font:'Great Vibes',size:fit(signer,'Great Vibes',400,0,200,32,18),weight:400,fill:ct.text,anchor:'middle'});
+    inner+=`<line x1="70" y1="268" x2="240" y2="268" stroke="${ct.sub}" stroke-width="1"/>`;
+    inner+=T(155,286,role.toUpperCase(),{font:'Inter',size:8,weight:600,fill:ct.sub,anchor:'middle',track:.16});
+    inner+=`<circle cx="410" cy="248" r="36" fill="${sealCol}"/>`;
+    inner+=`<circle cx="410" cy="248" r="29" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.5"/>`;
+    inner+=T(410,257,ini,{font:'Cormorant Garamond',size:24,weight:700,fill:'#FFFFFF',anchor:'middle',track:.06});
+  }
+  return {w:W,h:H,inner};
+}
+
+function renderCards(){
+  const c=selectedConcept();if(!c)return;
+  const grid=el('card-grid');
+  grid.classList.toggle('is-portrait',S.cardOrient==='portrait');
+  const list=[
+    {id:'invitation',label:'Invitation Card',note:'Event invite styled with your logo & signature',draw:()=>buildInviteCard(c)},
+    {id:'thankyou',label:'Thank You Card',note:'Split-tone note card with custom message',draw:()=>buildThankYouCard(c)},
+    {id:'business',label:'Business Card',note:'Branded contact card with founder sign-off',draw:()=>buildBusinessCard(c)},
+    {id:'voucher',label:'VIP Pass / Gift Voucher',note:'Privilege ticket pass with app icon stub',draw:()=>buildVoucherCard(c)},
+    {id:'certificate',label:'Authenticity Certificate',note:'Official studio certificate with seal',draw:()=>buildCertificateCard(c)}
+  ];
+  grid.innerHTML=list.map(item=>{
+    const d=item.draw();
+    return `<article class="card" data-card="${item.id}">
+      <div class="card-cv">${svgDisplay(d,item.label)}</div>
+      <div class="foot"><div><b>${item.label}</b><span>${item.note}</span></div>
+      <div class="acts"><button class="btn sm" type="button" data-act="copy-card">Copy SVG</button>${dlButton('dl-card')}</div></div>
+    </article>`;
+  }).join('');
+}
+
+function renderAll(){renderStatus();renderGrid();renderKit();renderSigs();renderCards()}
+
+async function generate(reset,fromUser){
+  const input=readInput();if(!input)return;
+  if(reset)S.variation=0;
+  if(fromUser)S.example=false;
+  S.input=input;
+  if(!S.sigTouched)el('sig-name').value=input.name;
+  S.concepts=buildConcepts(input,S.variation);
+  if(!S.concepts.find(c=>c.id===S.selected))S.selected='horizontal';
+  renderAll();
+  const tok=++S.token;
+  const need=S.concepts.map(c=>[c.font.f,FONTS[c.font.f].w,input.name+input.tag]);
+  need.push(['Inter',500,'ABCDEFGHIJKLMNOPQRSTUVWXYZ']);
+  SIGS.forEach(e=>need.push([e.f,FONTS[e.f].w,el('sig-name').value||input.name]));
+  await ensureFonts(need);
+  if(tok!==S.token)return;
+  renderAll();
+}
+
+let toastTimer;
+function toast(msg){const t=el('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1800)}
+function showCode(txt){const p=el('codepanel');p.hidden=false;const ta=el('code-text');ta.value=txt;ta.focus();ta.select()}
+async function copyText(txt,label){
+  try{await navigator.clipboard.writeText(txt);toast(label+' copied')}
+  catch(e){showCode(txt)}
+}
+function download(file,txt){
+  const url=URL.createObjectURL(new Blob([txt],{type:'image/svg+xml'}));
+  const a=document.createElement('a');a.href=url;a.download=file;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+const slug=s=>(s||'logo').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'logo';
+function conceptSVG(c){
+  const t=theme(S.bg,c.ctx.pal,S.fill==='gradient'),d=c.draw(c,t);
+  return svgExport(d,t.mode==='dark'?t.bg:null,[c.font.f,'Inter']);
+}
+function sigSVG(i){
+  const e=SIGS[i],pal=selectedConcept().ctx.pal;
+  return svgExport(sigInner(e,el('sig-name').value,false,i,pal,S.fill==='gradient'),null,[e.f,'Inter']);
+}
+
+/* --- DRAW YOUR OWN SIGNATURE PAD --- */
+(function initSignaturePad(){
+  const pad=el('sig-pad');
+  if(!pad)return;
+  let drawing=false,currentPath=null,strokes=[],penColor='#14161B';
+
+  function getPoint(e){
+    const rect=pad.getBoundingClientRect();
+    const x=((e.clientX-rect.left)/rect.width)*720;
+    const y=((e.clientY-rect.top)/rect.height)*165;
+    return [r1(x),r1(y)];
+  }
+
+  pad.addEventListener('pointerdown',e=>{
+    e.preventDefault();
+    pad.setPointerCapture(e.pointerId);
+    drawing=true;
+    const [x,y]=getPoint(e);
+    const p=document.createElementNS('http://www.w3.org/2000/svg','path');
+    p.setAttribute('fill','none');
+    p.setAttribute('stroke',penColor==='brand-grad'?'url(#pad-brand-grad)':penColor);
+    p.setAttribute('stroke-width',el('pen-size').value);
+    p.setAttribute('stroke-linecap','round');
+    p.setAttribute('stroke-linejoin','round');
+    p.setAttribute('d',`M${x} ${y} L${x} ${y}`);
+    pad.appendChild(p);
+    currentPath=p;
+    strokes.push(p);
+  });
+
+  pad.addEventListener('pointermove',e=>{
+    if(!drawing||!currentPath)return;
+    const [x,y]=getPoint(e);
+    currentPath.setAttribute('d',currentPath.getAttribute('d')+` L${x} ${y}`);
+  });
+
+  const stopDraw=()=>{drawing=false;currentPath=null;};
+  pad.addEventListener('pointerup',stopDraw);
+  pad.addEventListener('pointercancel',stopDraw);
+
+  document.querySelectorAll('.ink-dot').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      penColor=btn.dataset.ink;
+      document.querySelectorAll('.ink-dot').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+    });
+  });
+
+  el('pad-undo').addEventListener('click',()=>{const last=strokes.pop();if(last)last.remove()});
+  el('pad-clear').addEventListener('click',()=>{strokes.forEach(p=>p.remove());strokes=[]});
+
+  function drawnSVG(){
+    if(!strokes.length){toast('Draw your signature first');return null}
+    const defs=el('pad-defs')?`<defs>${el('pad-defs').innerHTML}</defs>`:'';
+    const inner=strokes.map(p=>p.outerHTML).join('');
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 165" width="720" height="165">${defs}${inner}</svg>`;
+  }
+
+  el('pad-copy').addEventListener('click',()=>{const svg=drawnSVG();if(svg)copyText(svg,'Drawn signature SVG')});
+  el('pad-dl').addEventListener('click',()=>{const svg=drawnSVG();if(svg)download(slug(el('sig-name').value)+'-hand-drawn-signature.svg',svg)});
+})();
+
+/* Studio Light/Dark Theme Toggle */
+el('studio-theme').addEventListener('click',()=>{
+  const root=document.documentElement;
+  const isDark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&window.matchMedia('(prefers-color-scheme:dark)').matches);
+  root.setAttribute('data-theme',isDark?'light':'dark');
+});
+
+el('brief').addEventListener('submit',e=>{
+  e.preventDefault();
+  generate(true,true).then(()=>{if(S.input)el('concepts').scrollIntoView({behavior:'smooth',block:'start'})});
+});
+el('more').addEventListener('click',()=>{S.variation++;generate(false,true)});
+
+/* Fill mode sync (Dropdown + Toolbar) */
+function setFillMode(mode){
+  S.fill=mode;
+  el('f-fill').value=mode;
+  document.querySelectorAll('#fill-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.fill===mode)));
+  renderAll();
+}
+el('f-fill').addEventListener('change',e=>setFillMode(e.target.value));
+document.querySelectorAll('#fill-seg button').forEach(b=>b.addEventListener('click',()=>setFillMode(b.dataset.fill)));
+
+document.querySelectorAll('#bg-seg button').forEach(b=>b.addEventListener('click',()=>{
+  S.bg=b.dataset.bg;
+  document.querySelectorAll('#bg-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  renderGrid();
+}));
+document.querySelectorAll('#card-orient-seg button').forEach(b=>b.addEventListener('click',()=>{
+  S.cardOrient=b.dataset.corient;
+  document.querySelectorAll('#card-orient-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  renderCards();
+}));
+document.querySelectorAll('#card-theme-seg button').forEach(b=>b.addEventListener('click',()=>{
+  S.cardTheme=b.dataset.ctheme;
+  document.querySelectorAll('#card-theme-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  renderCards();
+}));
+document.querySelectorAll('#card-style-seg button').forEach(b=>b.addEventListener('click',()=>{
+  S.cardStyle=b.dataset.cstyle;
+  document.querySelectorAll('#card-style-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  renderCards();
+}));
+
+el('grid').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-act]');if(!b)return;
+  const card=b.closest('.card'),c=S.concepts.find(x=>x.id===card.dataset.id);if(!c)return;
+  const act=b.dataset.act;
+  if(act==='pick'){
+    S.selected=c.id;
+    document.querySelectorAll('#grid .card').forEach(x=>{const on=x.dataset.id===c.id;x.dataset.selected=String(on);x.querySelector('.pick').setAttribute('aria-pressed',String(on))});
+    renderKit();renderSigs();renderCards();
+  }else if(act==='copy')copyText(conceptSVG(c),'SVG');
+  else if(act==='dl')download(slug(c.input.name)+'-'+c.id+'.svg',conceptSVG(c));
+});
+el('sig-grid').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-act]');if(!b)return;
+  const i=+b.closest('.card').dataset.i;
+  if(b.dataset.act==='copy-sig')copyText(sigSVG(i),'SVG');
+  else if(b.dataset.act==='dl-sig')download(slug(el('sig-name').value)+'-signature-'+slug(SIGS[i].label)+'.svg',sigSVG(i));
+});
+el('card-grid').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-act]');if(!b)return;
+  const c=selectedConcept(),id=b.closest('.card').dataset.card;
+  const map={invitation:buildInviteCard,thankyou:buildThankYouCard,business:buildBusinessCard,voucher:buildVoucherCard,certificate:buildCertificateCard};
+  const d=map[id](c);
+  const svg=svgExport(d,null,[c.font.f,'Great Vibes','Allura','Sacramento','Yellowtail','Cinzel','Cormorant Garamond','Space Grotesk','Fredoka','Inter']);
+  if(b.dataset.act==='copy-card')copyText(svg,'Card SVG');
+  else if(b.dataset.act==='dl-card')download(slug(c.input.name)+'-'+id+'-'+S.cardStyle+'-'+S.cardOrient+'.svg',svg);
+});
+el('palette').addEventListener('click',ev=>{
+  const b=ev.target.closest('[data-hex]');if(!b)return;
+  copyText(b.dataset.hex.toUpperCase(),b.dataset.hex.toUpperCase());
+});
+el('sig-name').addEventListener('input',()=>{S.sigTouched=true;renderSigs();renderCards();
+  const tok=++S.token;
+  ensureFonts(SIGS.map(e=>[e.f,FONTS[e.f].w,el('sig-name').value])).then(()=>{if(tok===S.token){renderSigs();renderCards()}});
+});
+['card-event','card-when','card-thanks','card-role','card-contact','card-offer'].forEach(id=>{
+  el(id).addEventListener('input',renderCards);
+});
+el('code-close').addEventListener('click',()=>{el('codepanel').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')el('codepanel').hidden=true});
+
+['f-tone','f-mood','f-industry'].forEach(id=>{
+  el(id).addEventListener('change',()=>generate(false,true));
+});
+
+let typeTimer;
+['f-name','f-tag','f-desc'].forEach(id=>{
+  el(id).addEventListener('input',()=>{
+    clearTimeout(typeTimer);
+    typeTimer=setTimeout(()=>generate(false,true),250);
+  });
+});
+
+generate(true,false);
+</script>
+</body>
+</html>
+
+```
